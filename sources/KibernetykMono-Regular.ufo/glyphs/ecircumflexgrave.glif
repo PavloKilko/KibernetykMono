@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ecircumflexgrave" format="2">
+  <advance width="720"/>
+  <unicode hex="1EC1"/>
+  <anchor x="360" y="600" name="top"/>
+  <anchor x="360" y="600" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="660" y="170.71068" type="line"/>
+      <point x="589.28932" y="170.71068" type="line"/>
+      <point x="518.57864" y="100" type="line"/>
+      <point x="201.42136" y="100" type="line"/>
+      <point x="160" y="141.42136" type="line"/>
+      <point x="160" y="458.57864" type="line"/>
+      <point x="201.42136" y="500" type="line"/>
+      <point x="518.57864" y="500" type="line"/>
+      <point x="560" y="458.57864" type="line"/>
+      <point x="560" y="350" type="line"/>
+      <point x="60" y="350" type="line"/>
+      <point x="60" y="250" type="line"/>
+      <point x="660" y="250" type="line"/>
+      <point x="660" y="500" type="line"/>
+      <point x="560" y="600" type="line"/>
+      <point x="160" y="600" type="line"/>
+      <point x="60" y="500" type="line"/>
+      <point x="60" y="100" type="line"/>
+      <point x="160" y="0" type="line"/>
+      <point x="560" y="0" type="line"/>
+      <point x="660" y="100" type="line"/>
+    </contour>
+    <contour>
+      <point x="244" y="635" type="line"/>
+      <point x="294.91169" y="635" type="line"/>
+      <point x="374.91169" y="715" type="line"/>
+      <point x="345.08831" y="715" type="line"/>
+      <point x="425.08831" y="635" type="line"/>
+      <point x="476" y="635" type="line"/>
+      <point x="476" y="685.91169" type="line"/>
+      <point x="374.91169" y="787" type="line"/>
+      <point x="345.08831" y="787" type="line"/>
+      <point x="244" y="685.91169" type="line"/>
+    </contour>
+    <contour>
+      <point x="233.45584" y="969" type="line"/>
+      <point x="233.45584" y="918.08831" type="line"/>
+      <point x="334.54416" y="817" type="line"/>
+      <point x="385.45584" y="817" type="line"/>
+      <point x="385.45584" y="867.91169" type="line"/>
+      <point x="284.36753" y="969" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

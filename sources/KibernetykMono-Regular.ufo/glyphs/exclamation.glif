@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclamation" format="2">
+  <advance width="720"/>
+  <unicode hex="0021"/>
+  <outline>
+    <contour>
+      <point x="292.5" y="0" type="line"/>
+      <point x="427.5" y="0" type="line"/>
+      <point x="427.5" y="135" type="line"/>
+      <point x="292.5" y="135" type="line"/>
+    </contour>
+    <contour>
+      <point x="410" y="260" type="line"/>
+      <point x="410" y="800" type="line"/>
+      <point x="310" y="800" type="line"/>
+      <point x="310" y="260" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -5,6 +5,8 @@ from __future__ import annotations
 import math
 
 from kibernetyk_mono_font_builder.core import GlyphBuilder, GlyphDefinition, dot, init_glyph, line, polyline
+from kibernetyk_mono_font_builder.glyphs.common.marks.combining import attach_mark, build_brevecomb
+
 
 def build_a_cyrillic(width: float) -> GlyphDefinition:
     radius = width / 2
@@ -374,7 +376,6 @@ def build_ii_cyrillic(width: float) -> GlyphDefinition:
 
 def build_ii_short_cyrillic(width: float) -> GlyphDefinition:
     radius = width / 2
-    accent_width = width * 9 / 10
     glyph = init_glyph("iishortcyrillic", "й")
     glyph.add(
         polyline(
@@ -388,17 +389,7 @@ def build_ii_short_cyrillic(width: float) -> GlyphDefinition:
         )
     )
 
-    glyph.add(
-        polyline(
-            accent_width,
-            [
-                (150, 800),
-                (250, 700),
-                (350, 700),
-                (450, 800),
-            ],
-        )
-    )
+    attach_mark(glyph, build_brevecomb(width), *glyph.anchors["top"])
     return glyph
 
 
@@ -665,7 +656,6 @@ def build_u_cyrillic(width: float) -> GlyphDefinition:
 def build_u_short_cyrillic(width: float) -> GlyphDefinition:
     radius = width / 2
     diagonal_offset = (math.sqrt(2) - 1) * radius
-    accent_width = width * 9 / 10
     glyph = init_glyph("ushortcyrillic", "ў")
     glyph.add(
         polyline(
@@ -695,17 +685,7 @@ def build_u_short_cyrillic(width: float) -> GlyphDefinition:
             ],
         )
     )
-    glyph.add(
-        polyline(
-            accent_width,
-            [
-                (150, 800),
-                (250, 700),
-                (350, 700),
-                (450, 800),
-            ],
-        )
-    )
+    attach_mark(glyph, build_brevecomb(width), *glyph.anchors["top"])
     return glyph
 
 

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six" format="2">
+  <advance width="720"/>
+  <unicode hex="0036"/>
+  <outline>
+    <contour>
+      <point x="660" y="604.74517" type="line"/>
+      <point x="660" y="650" type="line"/>
+      <point x="510" y="800" type="line"/>
+      <point x="210" y="800" type="line"/>
+      <point x="60" y="650" type="line"/>
+      <point x="60" y="150" type="line"/>
+      <point x="210" y="0" type="line"/>
+      <point x="510" y="0" type="line"/>
+      <point x="660" y="150" type="line"/>
+      <point x="660" y="332" type="line"/>
+      <point x="560" y="432" type="line"/>
+      <point x="60" y="432" type="line"/>
+      <point x="60" y="368" type="line"/>
+      <point x="533.49033" y="368" type="line"/>
+      <point x="596" y="305.49033" type="line"/>
+      <point x="596" y="176.50967" type="line"/>
+      <point x="483.49033" y="64" type="line"/>
+      <point x="236.50967" y="64" type="line"/>
+      <point x="124" y="176.50967" type="line"/>
+      <point x="124" y="623.49033" type="line"/>
+      <point x="236.50967" y="736" type="line"/>
+      <point x="483.49033" y="736" type="line"/>
+      <point x="614.74517" y="604.74517" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

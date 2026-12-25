@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="emdash" format="2">
+  <advance width="720"/>
+  <unicode hex="2014"/>
+  <outline>
+    <contour>
+      <point x="60" y="268" type="line"/>
+      <point x="660" y="268" type="line"/>
+      <point x="660" y="332" type="line"/>
+      <point x="60" y="332" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

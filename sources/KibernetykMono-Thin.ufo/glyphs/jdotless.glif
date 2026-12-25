@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jdotless" format="2">
+  <advance width="720"/>
+  <unicode hex="0237"/>
+  <anchor x="360" y="600" name="top"/>
+  <anchor x="360" y="600" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="60" y="536" type="line"/>
+      <point x="428" y="536" type="line"/>
+      <point x="428" y="-18" type="line"/>
+      <point x="310" y="-136" type="line"/>
+      <point x="60" y="-136" type="line"/>
+      <point x="60" y="-200" type="line"/>
+      <point x="336.50967" y="-200" type="line"/>
+      <point x="492" y="-44.50967" type="line"/>
+      <point x="492" y="600" type="line"/>
+      <point x="60" y="600" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

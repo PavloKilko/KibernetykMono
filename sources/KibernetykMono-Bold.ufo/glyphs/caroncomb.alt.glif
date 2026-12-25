@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb.alt" format="2">
+  <outline>
+    <contour>
+      <point x="-128" y="747" type="line"/>
+      <point x="25" y="747" type="line"/>
+      <point x="25" y="900" type="line"/>
+      <point x="-128" y="900" type="line"/>
+    </contour>
+    <contour>
+      <point x="-51.5" y="861.75" type="line"/>
+      <point x="-51.5" y="726.09367" type="line"/>
+      <point x="-66.59367" y="711" type="line"/>
+      <point x="-128" y="711" type="line"/>
+      <point x="-128" y="634.5" type="line"/>
+      <point x="-34.90633" y="634.5" type="line"/>
+      <point x="25" y="694.40633" type="line"/>
+      <point x="25" y="861.75" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

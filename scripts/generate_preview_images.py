@@ -24,11 +24,16 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from kibernetyk_mono_font_builder import build_ttf, render_glyphs
-from kibernetyk_mono_font_builder.core.config import WEIGHT_WIDTHS
+from kibernetyk_mono_font_builder.core.config import RELEASE_VERSION, WEIGHT_WIDTHS
 
 BACKGROUND = "#fcf7eb"
 INK = "#000000"
 ACCENTS = ("#e2393e", "#f8841e", "#fec029", "#5ab73f", "#0096d5")
+CARD_EDGE = "#20160e"
+CARD_LABEL = "#07577e"
+FACTS_WIDTH = 1080
+FACTS_HEIGHT = 50
+FACTS_DEPTH = 6
 WEIGHTS = {
     "Thin": ("thin", 100),
     "ExtraLight": ("extralight", 200),
@@ -63,7 +68,7 @@ class OutlineFont:
 
     def text(
         self, value: str, x: float, baseline: float, size: float,
-        *, color: str = INK,
+        *, color: str = INK, tracking: float = 0,
     ) -> str:
         scale = size / self.units_per_em
         paths: list[str] = []
@@ -80,7 +85,7 @@ class OutlineFont:
                     f'transform="translate({cursor:.3f} {baseline:.3f}) '
                     f'scale({scale:.6f} {-scale:.6f})" fill="{color}"/>'
                 )
-            cursor += self.metrics[glyph_name][0] * scale
+            cursor += self.metrics[glyph_name][0] * scale + tracking * size
 
         return "".join(paths)
 
@@ -91,7 +96,20 @@ class OutlineFont:
             for character in value
         )
 
-    def shaped_text(self, value: str, x: float, baseline: float, size: float) -> str:
+    def vertical_bounds(self, value: str, size: float) -> tuple[float, float]:
+        outlines = self.font["glyf"]
+        glyphs = [outlines[self.glyph_name(char)] for char in set(value)]
+        drawn = [glyph for glyph in glyphs if glyph.numberOfContours]
+        scale = size / self.units_per_em
+        return (
+            min((glyph.yMin for glyph in drawn), default=0) * scale,
+            max((glyph.yMax for glyph in drawn), default=0) * scale,
+        )
+
+    def shaped_text(
+        self, value: str, x: float, baseline: float, size: float,
+        *, tracking: float = 0,
+    ) -> str:
         result = subprocess.run(
             ["hb-shape", "--output-format=json", str(self.path), value],
             check=True,
@@ -102,7 +120,12 @@ class OutlineFont:
         paths: list[str] = []
         cursor = x
 
+        previous_cluster = None
         for item in json.loads(result.stdout):
+            cluster = item["cl"]
+            if previous_cluster is not None and cluster != previous_cluster:
+                cursor += tracking * size
+            previous_cluster = cluster
             glyph_name = item["g"]
             pen = SVGPathPen(self.glyphs)
             self.glyphs[glyph_name].draw(pen)
@@ -133,13 +156,37 @@ def svg_document(width: int, height: int, content: str) -> str:
     )
 
 
-def color_tape(x: int, y: int, width: int, height: int) -> str:
+def color_tape(x: float, y: float, width: float, height: float) -> str:
     segment = width / len(ACCENTS)
     return "".join(
-        f'<rect x="{x + index * segment:.2f}" y="{y}" '
-        f'width="{segment + 0.5:.2f}" height="{height}" fill="{color}"/>'
+        f'<rect x="{x + index * segment:.2f}" y="{y:.2f}" '
+        f'width="{segment + (0.5 if index < len(ACCENTS) - 1 else 0):.2f}" '
+        f'height="{height:.2f}" fill="{color}"/>'
         for index, color in enumerate(ACCENTS)
     )
+
+
+def preview_gutter(width: int) -> int:
+    """Match the site's horizontal gutter at the preview's canvas width."""
+    return round(max(20, min(width * .04, 72)))
+
+
+def wordmark(font: OutlineFont, x: float, top: float, width: float) -> str:
+    """Lay out the two lines within the desktop hero's content box."""
+    size = width * (184 / 1435)  # Font size and content width in the HTML reference.
+    tracking = -.055
+    _, title_top = font.vertical_bounds("Kibernetyk", size)
+    first_baseline = top + title_top
+    tape_top = first_baseline + .45 * size
+    tape_height = .75 * size
+    mono_baseline = tape_top + tape_height
+    mono_width = font.text_width("Mono", size) + len("Mono") * tracking * size
+    tape_offset = mono_width + .08 * width
+    return "".join((
+        font.text("Kibernetyk", x, first_baseline, size, tracking=tracking),
+        font.text("Mono", x, mono_baseline, size, tracking=tracking),
+        color_tape(x + tape_offset, tape_top, width - tape_offset, tape_height),
+    ))
 
 
 def text_block(
@@ -159,29 +206,42 @@ def text_block(
 
 
 def facts_panel(font: OutlineFont, x: float, top: float, width: float) -> str:
-    widths = (28, 28, 30)
-    labels = (
-        f"{len(font.font.getGlyphOrder())} GLYPHS",
-        f"{len(WEIGHTS)} WEIGHTS",
-        "LATIN + CYRILLIC CORE",
+    values = (
+        f"v.{RELEASE_VERSION}",
+        f"{len(font.font.getGlyphOrder())} Glyphs",
+        f"{len(WEIGHTS)} Weights",
     )
-    lines = (
-        "┌" + "┬".join("─" * width for width in widths) + "┐",
-        "│" + "│".join(" " * columns for columns in widths) + "│",
-        "└" + "┴".join("─" * width for width in widths) + "┘",
-    )
-    size = width / font.text_width(lines[0], 1)
-    cell_width = font.text_width(" ", size)
-    label_size = size * 1.4
-    cap_height = font.font["OS/2"].sCapHeight / font.units_per_em
-    baseline = top + size * 1.8 + cap_height * label_size / 2
-    parts = [text_block(font, lines, x, top, size)]
-    cursor = x + cell_width
-    for label, columns in zip(labels, widths):
-        center = cursor + columns * cell_width / 2
-        label_x = center - font.text_width(label, label_size) / 2
-        parts.append(font.text(label, label_x, baseline, label_size))
-        cursor += (columns + 1) * cell_width
+    scale = width / FACTS_WIDTH
+    height = FACTS_HEIGHT
+    right_edge = FACTS_WIDTH - FACTS_DEPTH - 1
+    outline = f"M16 1H{right_edge}V{height - 1}H1V16Z"
+    parts = [
+        '<defs><linearGradient id="card-stock" x1="0" y1="0" x2="1" y2="1">'
+        '<stop stop-color="#f4dda2"/><stop offset="1" stop-color="#e9c578"/>'
+        '</linearGradient></defs>',
+        f'<g transform="translate({x} {top}) scale({scale:.6f})">',
+        f'<path d="{outline}" transform="translate({FACTS_DEPTH} {FACTS_DEPTH})" '
+        f'fill="{CARD_EDGE}" stroke="{CARD_EDGE}" stroke-width="2"/>',
+        f'<path d="{outline}" fill="url(#card-stock)" stroke="{CARD_EDGE}" stroke-width="2"/>',
+        f'<circle cx="27.5" cy="{height / 2}" r="8" fill="{CARD_EDGE}"/>',
+        f'<circle cx="28.5" cy="{height / 2}" r="5.5" fill="{BACKGROUND}"/>',
+    ]
+    binding, right_inset = 55, 16
+    column_width = (right_edge - binding - right_inset) / len(values)
+    for index, value in enumerate(values):
+        left = binding + index * column_width
+        center = left + column_width / 2
+        if index:
+            parts.append(
+                f'<path d="M{left:.2f} 12V{height - 12}" '
+                f'stroke="{CARD_EDGE}" stroke-opacity=".22"/>'
+            )
+        value_size = 24
+        parts.append(font.text(
+            value, center - font.text_width(value, value_size) / 2,
+            34, value_size,
+        ))
+    parts.append("</g>")
     return "".join(parts)
 
 
@@ -201,14 +261,15 @@ def write_png(svg: str, destination: Path) -> None:
         )
 
 
-def social_preview(regular: OutlineFont) -> str:
+def social_preview(regular: OutlineFont, medium: OutlineFont) -> str:
+    width = 1200
+    gutter = preview_gutter(width)
+    content_width = width - 2 * gutter
     parts = [
-        regular.text("Kibernetyk", 60, 240, 150),
-        regular.text("Mono", 60, 485, 150),
-        color_tape(510, 335, 630, 150),
-        facts_panel(regular, 60, 545, 1080),
+        wordmark(regular, gutter, 95, content_width),
+        facts_panel(medium, gutter, 475, content_width),
     ]
-    return svg_document(1200, 630, "".join(parts))
+    return svg_document(width, 630, "".join(parts))
 
 
 def graphics_specimen() -> tuple[str, ...]:
@@ -236,41 +297,88 @@ def graphics_specimen() -> tuple[str, ...]:
 
 def readme_preview(fonts: dict[str, OutlineFont]) -> str:
     regular = fonts["Regular"]
+    medium = fonts["Medium"]
     bold = fonts["Bold"]
+    width = 1600
+    gutter = preview_gutter(width)
+    content_width = width - 2 * gutter
+    facts_top = 521
+    title_size = 58
+    section_gap = 68
+    title_gap = 42
     parts = [
-        regular.text("Kibernetyk", 60, 215, 200),
-        regular.text("Mono", 60, 480, 200),
-        color_tape(660, 305, 880, 175),
-        facts_panel(regular, 60, 550, 1480),
-        bold.text("Regular (400)", 60, 715, 58),
+        wordmark(regular, gutter, gutter, content_width),
+        facts_panel(medium, gutter, facts_top, content_width),
     ]
 
-    glyph_lines = (
-        (False, "ABCDEFGHIJKLMNOPQRSTUVWXYZ"),
-        (False, "abcdefghijklmnopqrstuvwxyz"),
-        (False, "0123456789  ! \" # $ % & ' ( ) * + , - . /"),
-        (False, ": ; < = > ? @ [ \\ ] ^ _ ` { | } ~"),
-        (False, "АБВГҐДЕЄЁЖЗИІЇЙКЛМНОПРСТУЎФХЦЧШЩЪЫЬЭЮЯ"),
-        (False, "абвгґдеєёжзиіїйклмнопрстуўфхцчшщъыьэюя"),
-        (True, "a\u0300 a\u0301 a\u0302 a\u0303 a\u0304 a\u030C a\u0307 a\u0308 a\u030A a\u030B a\u0306 a\u0327 a\u0326 a\u0328"),
+    def section_title(title: str, previous_bottom: float) -> float:
+        ink_bottom, ink_top = bold.vertical_bounds(title, title_size)
+        baseline = previous_bottom + section_gap + ink_top
+        parts.append(bold.text(title, gutter, baseline, title_size))
+        return baseline - ink_bottom + title_gap
+
+    facts_bottom = facts_top + (FACTS_HEIGHT + FACTS_DEPTH) * content_width / FACTS_WIDTH
+    specimens_top = section_title("Multilingual Coverage", facts_bottom)
+
+    specimens = (
+        ("LATIN CORE", (
+            "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+            "abcdefghijklmnopqrstuvwxyz",
+            "ÆæŒœßØø",
+            "a\u0300a\u0301a\u0302a\u0303a\u0304a\u030Ca\u0307"
+            "a\u0308a\u030Aa\u030Ba\u0306a\u0327a\u0326a\u0328",
+        )),
+        ("CYRILLIC CORE", (
+            "АБВГҐДЕЄЁЖЗИІЇЙКЛМНОПРСТУЎФХЦЧШЩЪЫЬЭЮЯ",
+            "абвгґдеєёжзиіїйклмнопрстуўфхцчшщъыьэюя",
+        )),
+        ("VIETNAMESE CORE", (
+            "ĂÂĐÊÔƠƯẮẰẲẴẶẤẦẨẪẬ",
+            "ăâđêôơướờởỡợứừửữự",
+        )),
+        ("DIGITS & SYMBOLS", (
+            "0123456789",
+            "!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~",
+            "¡¿«»‹›‘’‚“”„–—…•·",
+            "¢£¥€₫©®™§¶№°×÷−",
+        )),
     )
-    for index, (shaped, line) in enumerate(glyph_lines):
-        renderer = regular.shaped_text if shaped else regular.text
-        parts.append(renderer(line, 60, 810 + index * 72, 48))
+    label_size, glyph_size = 28, 43
+    row_advance, group_gap = 64, 16
+    label_ascent = label_size * bold.font["OS/2"].sCapHeight / bold.units_per_em
+    baseline = specimens_top + label_ascent
+    for label, lines in specimens:
+        parts.append(bold.text(label, gutter, baseline, label_size, color=CARD_LABEL))
+        baseline += 61
+        for line in lines:
+            parts.append(regular.shaped_text(line, gutter, baseline, glyph_size, tracking=.18))
+            baseline += row_advance
+        baseline += group_gap
 
-    parts.append(bold.text("Box drawing + block elements", 60, 1400, 58))
-    parts.append(text_block(regular, graphics_specimen(), 64, 1450, 200 / 9))
+    last_row = specimens[-1][1][-1]
+    last_row_bottom, _ = regular.vertical_bounds(last_row, glyph_size)
+    specimen_bottom = baseline - row_advance - group_gap - last_row_bottom
+    graphics_top = section_title("Terminal Graphics", specimen_bottom)
+    graphics = graphics_specimen()
+    graphics_size = content_width / regular.text_width(max(graphics, key=len), 1)
+    parts.append(text_block(regular, graphics, gutter, graphics_top, graphics_size))
 
-    parts.append(bold.text("7 Weights", 60, 1850, 58))
+    graphics_bottom = max(
+        graphics_top + graphics_size * (1 + index * 1.2)
+        - regular.vertical_bounds(line, graphics_size)[0]
+        for index, line in enumerate(graphics) if line
+    )
+    weights_top = section_title(f"{len(WEIGHTS)} Weights", graphics_bottom)
     pangram = "Cyber wizards pack my box with five dozen electric liquor jugs."
+    font_size = 25
+    first_baseline = weights_top + font_size * .8
     for index, (name, (_, weight)) in enumerate(WEIGHTS.items()):
-        baseline = 1940 + index * 68
+        baseline = first_baseline + index * 68
         font = fonts[name]
-        font_size = 26
-        parts.append(font.text(f"{name} ({weight})", 60, baseline, font_size))
-        parts.append(font.text(pangram, 400, baseline, font_size))
+        parts.append(font.text(f"{name} ({weight})", gutter, baseline, font_size))
+        parts.append(font.text(pangram, gutter + 340, baseline, font_size))
 
-    return svg_document(1600, 2440, "".join(parts))
+    return svg_document(width, round(baseline + 92), "".join(parts))
 
 
 def main() -> None:
@@ -296,7 +404,7 @@ def main() -> None:
             for name in WEIGHTS:
                 fonts[name] = OutlineFont(font_dir / f"KibernetykMono-{name}.ttf")
             # Validate both documents before replacing either preview image.
-            social = social_preview(fonts["Regular"])
+            social = social_preview(fonts["Regular"], fonts["Medium"])
             readme = readme_preview(fonts)
             write_png(social, ROOT / "docs" / "assets" / "site-preview.png")
             write_svg(readme, README_PREVIEW)

@@ -364,38 +364,40 @@ def build_emdash(width: float) -> GlyphDefinition:
     return glyph
 
 
-def build_quoteleft(width: float) -> GlyphDefinition:
+def _build_opening_quote(
+    width: float, name: str, codepoint: int, centers: tuple[int, ...],
+) -> GlyphDefinition:
     dot_width = width * 1.5
     dot_radius = dot_width / 2
 
     tail_width = dot_radius
     tail_radius = tail_width / 2
 
-    # Align visible left edge of tail with visible left edge of dot
-    tail_x = 300 - dot_radius + tail_radius
-
-    glyph = init_glyph("quoteleft", 0x2018)
-
-    glyph.add(
-        dot(
-            dot_width,
-            (300, 600),
+    # Rotating the closing quote puts its dot center 150 units lower.
+    # This preserves the same ink bounds as the closing quote.
+    dot_y = 800 - 150
+    tail_y = dot_y + dot_radius - tail_radius
+    glyph = init_glyph(name, codepoint)
+    for dot_x in centers:
+        tail_x = dot_x - dot_radius + tail_radius
+        glyph.add(dot(dot_width, (dot_x, dot_y)))
+        glyph.add(
+            polyline(
+                tail_width,
+                [
+                    (tail_x, dot_y),
+                    (tail_x, tail_y + 100),
+                    (tail_x + 50, tail_y + 150),
+                    (dot_x + dot_radius - tail_radius, tail_y + 150),
+                ],
+            )
         )
-    )
-
-    glyph.add(
-        polyline(
-            tail_width,
-            [
-                (tail_x, 600),
-                (tail_x, 700 + dot_radius - tail_radius),
-                (tail_x + 50, 750 + dot_radius - tail_radius),
-                (300 + dot_radius - tail_radius, 750 + dot_radius - tail_radius),
-            ],
-        )
-    )
 
     return glyph
+
+
+def build_quoteleft(width: float) -> GlyphDefinition:
+    return _build_opening_quote(width, "quoteleft", 0x2018, (300,))
 
 
 def build_quoteright(width: float) -> GlyphDefinition:
@@ -473,41 +475,7 @@ def build_quotesinglbase(width: float) -> GlyphDefinition:
 
 
 def build_quotedblleft(width: float) -> GlyphDefinition:
-    dot_width = width * 1.5
-    dot_radius = dot_width / 2
-
-    tail_width = dot_radius
-    tail_radius = tail_width / 2
-
-    glyph = init_glyph("quotedblleft", 0x201C)
-
-    for dot_x in (150, 450):
-        # Align visible left edge of tail with visible left edge of dot
-        tail_x = dot_x - dot_radius + tail_radius
-
-        glyph.add(
-            dot(
-                dot_width,
-                (dot_x, 600),
-            )
-        )
-
-        glyph.add(
-            polyline(
-                tail_width,
-                [
-                    (tail_x, 600),
-                    (tail_x, 700 + dot_radius - tail_radius),
-                    (tail_x + 50, 750 + dot_radius - tail_radius),
-                    (
-                        dot_x + dot_radius - tail_radius,
-                        750 + dot_radius - tail_radius,
-                    ),
-                ],
-            )
-        )
-
-    return glyph
+    return _build_opening_quote(width, "quotedblleft", 0x201C, (150, 450))
 
 
 def build_quotedblright(width: float) -> GlyphDefinition:

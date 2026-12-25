@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaaccentcomb" format="2">
+  <unicode hex="0326"/>
+  <anchor x="0" y="0" name="_bottom"/>
+  <outline>
+    <contour>
+      <point x="-56.25" y="-200" type="line"/>
+      <point x="56.25" y="-200" type="line"/>
+      <point x="56.25" y="-87.5" type="line"/>
+      <point x="-56.25" y="-87.5" type="line"/>
+    </contour>
+    <contour>
+      <point x="0" y="-115.625" type="line"/>
+      <point x="0" y="-235.22524" type="line"/>
+      <point x="-21.02476" y="-256.25" type="line"/>
+      <point x="-56.25" y="-256.25" type="line"/>
+      <point x="-56.25" y="-312.5" type="line"/>
+      <point x="2.27476" y="-312.5" type="line"/>
+      <point x="56.25" y="-258.52476" type="line"/>
+      <point x="56.25" y="-115.625" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

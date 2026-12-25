@@ -7,6 +7,7 @@ import math
 from kibernetyk_mono_font_builder.core import GlyphBuilder, GlyphDefinition, dot, init_glyph, line, polygon, polyline
 from kibernetyk_mono_font_builder.core.config import COMMA_ACCENT_SCALE, COMMA_CARON_TOP
 from kibernetyk_mono_font_builder.glyphs.ascii.letters.uppercase import build_G, build_K, build_L, build_N, build_U
+from kibernetyk_mono_font_builder.glyphs.common.marks.combining import attach_mark, build_acutecomb
 
 def build_Agrave(width: float) -> GlyphDefinition:
     glyph = init_glyph("Agrave", 0x00C0)
@@ -490,16 +491,9 @@ def build_Lacute(width: float) -> GlyphDefinition:
     glyph.objects.extend(build_L(width).objects)
 
     # Align the lower endpoint of acutecomb over the L stem's top terminal.
-    # Keep acutecomb's shape and its usual height above the cap-height anchor.
     stem_x = width / 2
     cap_height = glyph.anchors["top"][1]
-    glyph.add(
-        line(
-            width * 0.9,
-            (stem_x, cap_height + 150),
-            (stem_x + 100, cap_height + 250),
-        )
-    )
+    attach_mark(glyph, build_acutecomb(width), stem_x, cap_height)
     return glyph
 
 

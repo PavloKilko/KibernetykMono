@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Efcyrillic" format="2">
+  <advance width="720"/>
+  <unicode hex="0424"/>
+  <anchor x="360" y="800" name="top"/>
+  <anchor x="360" y="800" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="392" y="232" type="line"/>
+      <point x="186.50967" y="232" type="line"/>
+      <point x="124" y="294.50967" type="line"/>
+      <point x="124" y="673.49033" type="line"/>
+      <point x="186.50967" y="736" type="line"/>
+      <point x="533.49033" y="736" type="line"/>
+      <point x="596" y="673.49033" type="line"/>
+      <point x="596" y="294.50967" type="line"/>
+      <point x="533.49033" y="232" type="line"/>
+      <point x="328" y="232" type="line"/>
+      <point x="328" y="168" type="line"/>
+      <point x="560" y="168" type="line"/>
+      <point x="660" y="268" type="line"/>
+      <point x="660" y="700" type="line"/>
+      <point x="560" y="800" type="line"/>
+      <point x="160" y="800" type="line"/>
+      <point x="60" y="700" type="line"/>
+      <point x="60" y="268" type="line"/>
+      <point x="160" y="168" type="line"/>
+      <point x="392" y="168" type="line"/>
+    </contour>
+    <contour>
+      <point x="328" y="800" type="line"/>
+      <point x="328" y="0" type="line"/>
+      <point x="392" y="0" type="line"/>
+      <point x="392" y="800" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

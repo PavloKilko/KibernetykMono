@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb" format="2">
+  <unicode hex="0303"/>
+  <anchor x="0" y="0" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-211.2" y="88.8" type="line"/>
+      <point x="-124.65013" y="88.8" type="line"/>
+      <point x="-74.65013" y="138.8" type="line"/>
+      <point x="-64.44736" y="138.8" type="line"/>
+      <point x="35.55264" y="88.8" type="line"/>
+      <point x="125.34987" y="88.8" type="line"/>
+      <point x="211.2" y="174.65013" type="line"/>
+      <point x="211.2" y="261.2" type="line"/>
+      <point x="124.65013" y="261.2" type="line"/>
+      <point x="74.65013" y="211.2" type="line"/>
+      <point x="64.44736" y="211.2" type="line"/>
+      <point x="-35.55264" y="261.2" type="line"/>
+      <point x="-125.34987" y="261.2" type="line"/>
+      <point x="-211.2" y="175.34987" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

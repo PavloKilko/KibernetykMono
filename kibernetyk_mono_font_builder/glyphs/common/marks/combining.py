@@ -1,11 +1,32 @@
-"""Blank builders for combining accent marks."""
+"""Combining accent marks and their placement in drawn glyphs."""
 
 from __future__ import annotations
 
-import math
-
 from kibernetyk_mono_font_builder.core import GlyphBuilder, GlyphDefinition, dot, init_glyph, line, polyline
 from kibernetyk_mono_font_builder.core.config import ADVANCE_WIDTH, COMMA_ACCENT_SCALE
+from kibernetyk_mono_font_builder.core.graphics_renderer import GlyphDot, GlyphLine, GlyphPolyline
+
+
+# The acute's lowest stroke center. Its visible gap is 150 minus half the stroke.
+TOP_ACCENT_Y = 150
+
+
+def attach_mark(
+    glyph: GlyphDefinition, mark: GlyphDefinition, dx: float, dy: float, scale: float = 1.0,
+) -> None:
+    def positioned(point: tuple[float, float]) -> tuple[float, float]:
+        return point[0] * scale + dx, point[1] * scale + dy
+
+    for stroke in mark.objects:
+        width = stroke.width * scale
+        if isinstance(stroke, GlyphDot):
+            glyph.add(dot(width, positioned(stroke.point)))
+        elif isinstance(stroke, GlyphLine):
+            glyph.add(line(width, positioned(stroke.a), positioned(stroke.b)))
+        elif isinstance(stroke, GlyphPolyline):
+            glyph.add(polyline(width, [positioned(point) for point in stroke.points]))
+        else:
+            raise TypeError(f"Unsupported stroke in {mark.name}: {stroke!r}")
 
 
 def build_gravecomb(width: float) -> GlyphDefinition:
@@ -20,8 +41,8 @@ def build_gravecomb(width: float) -> GlyphDefinition:
     glyph.add(
         line(
             accent_width,
-            (-100, 250),
-            (0, 150),
+            (-100, TOP_ACCENT_Y + 100),
+            (0, TOP_ACCENT_Y),
         )
     )
 
@@ -42,8 +63,8 @@ def build_acutecomb(width: float) -> GlyphDefinition:
     glyph.add(
         line(
             accent_width,
-            (0, 150),
-            (100, 250),
+            (0, TOP_ACCENT_Y),
+            (100, TOP_ACCENT_Y + 100),
         )
     )
 
@@ -55,6 +76,7 @@ def build_acutecomb(width: float) -> GlyphDefinition:
 
 def build_circumflexcomb(width: float) -> GlyphDefinition:
     accent_width = width * 0.9
+    y = TOP_ACCENT_Y
 
     glyph = init_glyph(
         "circumflexcomb",
@@ -66,9 +88,9 @@ def build_circumflexcomb(width: float) -> GlyphDefinition:
         polyline(
             accent_width,
             [
-                (-100, 100),
-                (0, 200),
-                (100, 100),
+                (-100, y),
+                (0, y + 100),
+                (100, y),
             ],
         )
     )
@@ -81,6 +103,7 @@ def build_circumflexcomb(width: float) -> GlyphDefinition:
 
 def build_tildecomb(width: float) -> GlyphDefinition:
     accent_width = width * 0.9
+    y = TOP_ACCENT_Y
 
     glyph = init_glyph(
         "tildecomb",
@@ -92,12 +115,12 @@ def build_tildecomb(width: float) -> GlyphDefinition:
         polyline(
             accent_width,
             [
-                (-150, 200),
-                (-100, 250),
-                (-50, 250),
-                (50, 200),
-                (100, 200),
-                (150, 250),
+                (-150, y),
+                (-100, y + 50),
+                (-50, y + 50),
+                (50, y),
+                (100, y),
+                (150, y + 50),
             ],
         )
     )
@@ -121,8 +144,8 @@ def build_macroncomb(width: float) -> GlyphDefinition:
     glyph.add(
         line(
             accent_width,
-            (-150 + radius, 200),
-            (150 - radius, 200),
+            (-150 + radius, TOP_ACCENT_Y),
+            (150 - radius, TOP_ACCENT_Y),
         )
     )
 
@@ -134,6 +157,7 @@ def build_macroncomb(width: float) -> GlyphDefinition:
 
 def build_brevecomb(width: float) -> GlyphDefinition:
     accent_width = width * 0.9
+    y = TOP_ACCENT_Y
 
     glyph = init_glyph(
         "brevecomb",
@@ -145,10 +169,10 @@ def build_brevecomb(width: float) -> GlyphDefinition:
         polyline(
             accent_width,
             [
-                (-150, 250),
-                (-50, 150),
-                (50, 150),
-                (150, 250),
+                (-150, y + 100),
+                (-50, y),
+                (50, y),
+                (150, y + 100),
             ],
         )
     )
@@ -175,8 +199,7 @@ def build_dotaccentcomb(width: float) -> GlyphDefinition:
         )
     )
 
-    glyph.mark_class = "top"
-    glyph.mark_anchor = (0, 0)
+    glyph.set_mark_anchor("topdot", (0, 0))
 
     return glyph
 
@@ -204,14 +227,14 @@ def build_dieresiscomb(width: float) -> GlyphDefinition:
         )
     )
 
-    glyph.mark_class = "top"
-    glyph.mark_anchor = (0, 0)
+    glyph.set_mark_anchor("topdot", (0, 0))
 
     return glyph
 
 
 def build_ringcomb(width: float) -> GlyphDefinition:
     accent_width = width * 0.9
+    y = TOP_ACCENT_Y
 
     glyph = init_glyph(
         "ringcomb",
@@ -223,16 +246,16 @@ def build_ringcomb(width: float) -> GlyphDefinition:
         polyline(
             accent_width,
             [
-                (-100, 200),
-                (-100, 250),
-                (-50, 300),
-                (50, 300),
-                (100, 250),
-                (100, 150),
-                (50, 100),
-                (-50, 100),
-                (-100, 150),
-                (-100, 200),
+                (-100, y + 100),
+                (-100, y + 150),
+                (-50, y + 200),
+                (50, y + 200),
+                (100, y + 150),
+                (100, y + 50),
+                (50, y),
+                (-50, y),
+                (-100, y + 50),
+                (-100, y + 100),
             ],
         )
     )
@@ -245,6 +268,7 @@ def build_ringcomb(width: float) -> GlyphDefinition:
 
 def build_hungarumlautcomb(width: float) -> GlyphDefinition:
     accent_width = width * 0.9
+    y = TOP_ACCENT_Y
 
     glyph = init_glyph(
         "hungarumlautcomb",
@@ -255,16 +279,16 @@ def build_hungarumlautcomb(width: float) -> GlyphDefinition:
     glyph.add(
         line(
             accent_width,
-            (-150, 150),
-            (-50, 250),
+            (-150, y),
+            (-50, y + 100),
         )
     )
 
     glyph.add(
         line(
             accent_width,
-            (100, 150),
-            (200, 250),
+            (100, y),
+            (200, y + 100),
         )
     )
 
@@ -275,6 +299,7 @@ def build_hungarumlautcomb(width: float) -> GlyphDefinition:
 
 def build_caroncomb(width: float) -> GlyphDefinition:
     accent_width = width * 0.9
+    y = TOP_ACCENT_Y
 
     glyph = init_glyph(
         "caroncomb",
@@ -286,9 +311,9 @@ def build_caroncomb(width: float) -> GlyphDefinition:
         polyline(
             accent_width,
             [
-                (-100, 200),
-                (0, 100),
-                (100, 200),
+                (-100, y + 100),
+                (0, y),
+                (100, y + 100),
             ],
         )
     )
@@ -420,6 +445,8 @@ BUILDERS: dict[str, GlyphBuilder] = {
 
 __all__ = [
     "BUILDERS",
+    "TOP_ACCENT_Y",
+    "attach_mark",
     "build_gravecomb",
     "build_acutecomb",
     "build_circumflexcomb",

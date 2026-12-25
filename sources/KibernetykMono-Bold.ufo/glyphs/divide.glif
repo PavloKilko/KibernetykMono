@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="divide" format="2">
+  <advance width="720"/>
+  <unicode hex="00F7"/>
+  <outline>
+    <contour>
+      <point x="110" y="232" type="line"/>
+      <point x="610" y="232" type="line"/>
+      <point x="610" y="368" type="line"/>
+      <point x="110" y="368" type="line"/>
+    </contour>
+    <contour>
+      <point x="278.4" y="18.4" type="line"/>
+      <point x="441.6" y="18.4" type="line"/>
+      <point x="441.6" y="181.6" type="line"/>
+      <point x="278.4" y="181.6" type="line"/>
+    </contour>
+    <contour>
+      <point x="278.4" y="418.4" type="line"/>
+      <point x="441.6" y="418.4" type="line"/>
+      <point x="441.6" y="581.6" type="line"/>
+      <point x="278.4" y="581.6" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

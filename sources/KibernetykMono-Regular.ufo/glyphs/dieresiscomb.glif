@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresiscomb" format="2">
+  <unicode hex="0308"/>
+  <anchor x="0" y="0" name="_topdot"/>
+  <outline>
+    <contour>
+      <point x="-212.5" y="137.5" type="line"/>
+      <point x="-87.5" y="137.5" type="line"/>
+      <point x="-87.5" y="262.5" type="line"/>
+      <point x="-212.5" y="262.5" type="line"/>
+    </contour>
+    <contour>
+      <point x="87.5" y="137.5" type="line"/>
+      <point x="212.5" y="137.5" type="line"/>
+      <point x="212.5" y="262.5" type="line"/>
+      <point x="87.5" y="262.5" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

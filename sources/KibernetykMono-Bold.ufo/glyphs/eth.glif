@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eth" format="2">
+  <advance width="720"/>
+  <unicode hex="00F0"/>
+  <anchor x="360" y="927.2" name="top"/>
+  <anchor x="360" y="600" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="196" y="232" type="line"/>
+      <point x="196" y="393.66696" type="line"/>
+      <point x="266.33304" y="464" type="line"/>
+      <point x="453.66696" y="464" type="line"/>
+      <point x="524" y="393.66696" type="line"/>
+      <point x="524" y="206.33304" type="line"/>
+      <point x="453.66696" y="136" type="line"/>
+      <point x="266.33304" y="136" type="line"/>
+      <point x="196" y="206.33304" type="line"/>
+      <point x="196" y="368" type="line"/>
+      <point x="60" y="368" type="line"/>
+      <point x="60" y="150" type="line"/>
+      <point x="210" y="0" type="line"/>
+      <point x="510" y="0" type="line"/>
+      <point x="660" y="150" type="line"/>
+      <point x="660" y="450" type="line"/>
+      <point x="510" y="600" type="line"/>
+      <point x="210" y="600" type="line"/>
+      <point x="60" y="450" type="line"/>
+      <point x="60" y="232" type="line"/>
+    </contour>
+    <contour>
+      <point x="660" y="400" type="line"/>
+      <point x="660" y="518.83491" type="line"/>
+      <point x="493.45627" y="796.4078" type="line"/>
+      <point x="319.06667" y="927.2" type="line"/>
+      <point x="228.4" y="927.2" type="line"/>
+      <point x="228.4" y="825.2" type="line"/>
+      <point x="390.54373" y="703.5922" type="line"/>
+      <point x="524" y="481.16509" type="line"/>
+      <point x="524" y="400" type="line"/>
+    </contour>
+    <contour>
+      <point x="254.50186" y="658.78651" type="line"/>
+      <point x="336.45939" y="658.78651" type="line"/>
+      <point x="615.49814" y="778.37455" type="line"/>
+      <point x="615.49814" y="891.21349" type="line"/>
+      <point x="533.54061" y="891.21349" type="line"/>
+      <point x="254.50186" y="771.62545" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kadescendercyrillic" format="2">
+  <advance width="720"/>
+  <unicode hex="049B"/>
+  <anchor x="360" y="600" name="top"/>
+  <anchor x="360" y="600" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="196" y="0" type="line"/>
+      <point x="196" y="600" type="line"/>
+      <point x="60" y="600" type="line"/>
+      <point x="60" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="524" y="600" type="line"/>
+      <point x="524" y="556.33304" type="line"/>
+      <point x="295.83348" y="328.16652" type="line"/>
+      <point x="295.83348" y="271.83348" type="line"/>
+      <point x="524" y="43.66696" type="line"/>
+      <point x="524" y="0" type="line"/>
+      <point x="599" y="0" type="line"/>
+      <point x="599" y="-200" type="line"/>
+      <point x="735" y="-200" type="line"/>
+      <point x="735" y="136" type="line"/>
+      <point x="660" y="136" type="line"/>
+      <point x="660" y="100" type="line"/>
+      <point x="431.83348" y="328.16652" type="line"/>
+      <point x="431.83348" y="271.83348" type="line"/>
+      <point x="660" y="500" type="line"/>
+      <point x="660" y="600" type="line"/>
+    </contour>
+    <contour>
+      <point x="60" y="232" type="line"/>
+      <point x="431.83348" y="232" type="line"/>
+      <point x="431.83348" y="368" type="line"/>
+      <point x="60" y="368" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

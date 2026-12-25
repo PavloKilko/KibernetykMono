@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciitilde" format="2">
+  <advance width="720"/>
+  <unicode hex="007E"/>
+  <outline>
+    <contour>
+      <point x="95.35534" y="285.35534" type="line"/>
+      <point x="166.06602" y="285.35534" type="line"/>
+      <point x="230.71068" y="350" type="line"/>
+      <point x="289.28932" y="350" type="line"/>
+      <point x="389.28932" y="250" type="line"/>
+      <point x="530.71068" y="250" type="line"/>
+      <point x="624.64466" y="343.93398" type="line"/>
+      <point x="624.64466" y="414.64466" type="line"/>
+      <point x="553.93398" y="414.64466" type="line"/>
+      <point x="489.28932" y="350" type="line"/>
+      <point x="430.71068" y="350" type="line"/>
+      <point x="330.71068" y="450" type="line"/>
+      <point x="189.28932" y="450" type="line"/>
+      <point x="95.35534" y="356.06602" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

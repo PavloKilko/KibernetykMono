@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="U" format="2">
+  <advance width="720"/>
+  <unicode hex="0055"/>
+  <anchor x="360" y="800" name="top"/>
+  <anchor x="360" y="800" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <anchor x="628" y="768" name="horn"/>
+  <outline>
+    <contour>
+      <point x="60" y="800" type="line"/>
+      <point x="60" y="150" type="line"/>
+      <point x="210" y="0" type="line"/>
+      <point x="510" y="0" type="line"/>
+      <point x="660" y="150" type="line"/>
+      <point x="660" y="800" type="line"/>
+      <point x="596" y="800" type="line"/>
+      <point x="596" y="176.50967" type="line"/>
+      <point x="483.49033" y="64" type="line"/>
+      <point x="236.50967" y="64" type="line"/>
+      <point x="124" y="176.50967" type="line"/>
+      <point x="124" y="800" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

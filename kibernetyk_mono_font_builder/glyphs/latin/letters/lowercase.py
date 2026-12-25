@@ -7,6 +7,7 @@ import math
 from kibernetyk_mono_font_builder.core import GlyphBuilder, GlyphDefinition, dot, init_glyph, line, polygon, polyline
 from kibernetyk_mono_font_builder.core.config import COMMA_ACCENT_SCALE, COMMA_CARON_TOP
 from kibernetyk_mono_font_builder.glyphs.ascii.letters.lowercase import build_d, build_e, build_g, build_k, build_l, build_n, build_t
+from kibernetyk_mono_font_builder.glyphs.common.marks.combining import attach_mark, build_acutecomb
 
 
 def build_germandbls(width: float) -> GlyphDefinition:
@@ -740,14 +741,8 @@ def build_lacute(width: float) -> GlyphDefinition:
 
     # Lowercase l reaches cap height, so use the uppercase top anchor.
     glyph.set_anchor("top", (300, 800))
-    anchor_x, anchor_y = glyph.anchors["top"]
-    glyph.add(
-        line(
-            width * 0.9,
-            (anchor_x, anchor_y + 150),
-            (anchor_x + 100, anchor_y + 250),
-        )
-    )
+    glyph.set_anchor("topdot", glyph.anchors["top"])
+    attach_mark(glyph, build_acutecomb(width), *glyph.anchors["top"])
     return glyph
 
 

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Elcyrillic" format="2">
+  <advance width="720"/>
+  <unicode hex="041B"/>
+  <anchor x="360" y="800" name="top"/>
+  <anchor x="360" y="800" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="60" y="0" type="line"/>
+      <point x="130.71068" y="0" type="line"/>
+      <point x="258.43413" y="127.72345" type="line"/>
+      <point x="302.4554" y="700" type="line"/>
+      <point x="560" y="700" type="line"/>
+      <point x="560" y="0" type="line"/>
+      <point x="660" y="0" type="line"/>
+      <point x="660" y="800" type="line"/>
+      <point x="209.85229" y="800" type="line"/>
+      <point x="161.56587" y="172.27655" type="line"/>
+      <point x="60" y="70.71068" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

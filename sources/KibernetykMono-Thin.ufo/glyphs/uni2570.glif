@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2570" format="2">
+  <advance width="720"/>
+  <unicode hex="2570"/>
+  <outline>
+    <contour>
+      <point x="337.6" y="1105" type="line"/>
+      <point x="337.6" y="577.6" type="line"/>
+      <point x="537.6" y="377.6" type="line"/>
+      <point x="765" y="377.6" type="line"/>
+      <point x="765" y="422.4" type="line"/>
+      <point x="556.15677" y="422.4" type="line"/>
+      <point x="382.4" y="596.15677" type="line"/>
+      <point x="382.4" y="1105" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

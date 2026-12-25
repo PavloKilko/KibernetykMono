@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lacute" format="2">
+  <advance width="720"/>
+  <unicode hex="0139"/>
+  <anchor x="360" y="800" name="top"/>
+  <anchor x="360" y="800" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="660" y="100" type="line"/>
+      <point x="160" y="100" type="line"/>
+      <point x="160" y="800" type="line"/>
+      <point x="60" y="800" type="line"/>
+      <point x="60" y="0" type="line"/>
+      <point x="660" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="65" y="905" type="line"/>
+      <point x="128.63961" y="905" type="line"/>
+      <point x="255" y="1031.36039" type="line"/>
+      <point x="255" y="1095" type="line"/>
+      <point x="191.36039" y="1095" type="line"/>
+      <point x="65" y="968.63961" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="degree" format="2">
+  <advance width="720"/>
+  <unicode hex="00B0"/>
+  <outline>
+    <contour>
+      <point x="215" y="564.69372" type="line"/>
+      <point x="324.69372" y="455" type="line"/>
+      <point x="445.30628" y="455" type="line"/>
+      <point x="555" y="564.69372" type="line"/>
+      <point x="555" y="685.30628" type="line"/>
+      <point x="445.30628" y="795" type="line"/>
+      <point x="324.69372" y="795" type="line"/>
+      <point x="215" y="685.30628" type="line"/>
+      <point x="215" y="625" type="line"/>
+    </contour>
+    <contour>
+      <point x="305" y="625" type="line"/>
+      <point x="305" y="648.02706" type="line"/>
+      <point x="361.97294" y="705" type="line"/>
+      <point x="408.02706" y="705" type="line"/>
+      <point x="465" y="648.02706" type="line"/>
+      <point x="465" y="601.97294" type="line"/>
+      <point x="408.02706" y="545" type="line"/>
+      <point x="361.97294" y="545" type="line"/>
+      <point x="305" y="601.97294" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

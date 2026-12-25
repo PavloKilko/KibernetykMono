@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hungarumlaut" format="2">
+  <advance width="720"/>
+  <unicode hex="02DD"/>
+  <outline>
+    <contour>
+      <point x="181.2" y="721.2" type="line"/>
+      <point x="221.92935" y="721.2" type="line"/>
+      <point x="338.8" y="838.07065" type="line"/>
+      <point x="338.8" y="878.8" type="line"/>
+      <point x="298.07065" y="878.8" type="line"/>
+      <point x="181.2" y="761.92935" type="line"/>
+    </contour>
+    <contour>
+      <point x="431.2" y="721.2" type="line"/>
+      <point x="471.92935" y="721.2" type="line"/>
+      <point x="588.8" y="838.07065" type="line"/>
+      <point x="588.8" y="878.8" type="line"/>
+      <point x="548.07065" y="878.8" type="line"/>
+      <point x="431.2" y="761.92935" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

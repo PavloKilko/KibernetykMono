@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ocircumflexdotbelow" format="2">
+  <advance width="720"/>
+  <unicode hex="1ED8"/>
+  <anchor x="360" y="800" name="top"/>
+  <anchor x="360" y="800" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="196" y="332" type="line"/>
+      <point x="196" y="593.66696" type="line"/>
+      <point x="266.33304" y="664" type="line"/>
+      <point x="453.66696" y="664" type="line"/>
+      <point x="524" y="593.66696" type="line"/>
+      <point x="524" y="206.33304" type="line"/>
+      <point x="453.66696" y="136" type="line"/>
+      <point x="266.33304" y="136" type="line"/>
+      <point x="196" y="206.33304" type="line"/>
+      <point x="196" y="468" type="line"/>
+      <point x="60" y="468" type="line"/>
+      <point x="60" y="150" type="line"/>
+      <point x="210" y="0" type="line"/>
+      <point x="510" y="0" type="line"/>
+      <point x="660" y="150" type="line"/>
+      <point x="660" y="650" type="line"/>
+      <point x="510" y="800" type="line"/>
+      <point x="210" y="800" type="line"/>
+      <point x="60" y="650" type="line"/>
+      <point x="60" y="332" type="line"/>
+    </contour>
+    <contour>
+      <point x="275" y="-217" type="line"/>
+      <point x="445" y="-217" type="line"/>
+      <point x="445" y="-47" type="line"/>
+      <point x="275" y="-47" type="line"/>
+    </contour>
+    <contour>
+      <point x="198.8" y="888.8" type="line"/>
+      <point x="285.34987" y="888.8" type="line"/>
+      <point x="385.34987" y="988.8" type="line"/>
+      <point x="334.65013" y="988.8" type="line"/>
+      <point x="434.65013" y="888.8" type="line"/>
+      <point x="521.2" y="888.8" type="line"/>
+      <point x="521.2" y="975.34987" type="line"/>
+      <point x="385.34987" y="1111.2" type="line"/>
+      <point x="334.65013" y="1111.2" type="line"/>
+      <point x="198.8" y="975.34987" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

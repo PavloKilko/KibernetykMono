@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abrevedotbelow" format="2">
+  <advance width="720"/>
+  <unicode hex="1EB6"/>
+  <anchor x="360" y="800" name="top"/>
+  <anchor x="360" y="800" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="196" y="0" type="line"/>
+      <point x="196" y="593.66696" type="line"/>
+      <point x="266.33304" y="664" type="line"/>
+      <point x="453.66696" y="664" type="line"/>
+      <point x="524" y="593.66696" type="line"/>
+      <point x="524" y="0" type="line"/>
+      <point x="660" y="0" type="line"/>
+      <point x="660" y="650" type="line"/>
+      <point x="510" y="800" type="line"/>
+      <point x="210" y="800" type="line"/>
+      <point x="60" y="650" type="line"/>
+      <point x="60" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="60" y="332" type="line"/>
+      <point x="660" y="332" type="line"/>
+      <point x="660" y="468" type="line"/>
+      <point x="60" y="468" type="line"/>
+    </contour>
+    <contour>
+      <point x="275" y="-217" type="line"/>
+      <point x="445" y="-217" type="line"/>
+      <point x="445" y="-47" type="line"/>
+      <point x="275" y="-47" type="line"/>
+    </contour>
+    <contour>
+      <point x="148.8" y="1111.2" type="line"/>
+      <point x="148.8" y="1024.65013" type="line"/>
+      <point x="284.65013" y="888.8" type="line"/>
+      <point x="435.34987" y="888.8" type="line"/>
+      <point x="571.2" y="1024.65013" type="line"/>
+      <point x="571.2" y="1111.2" type="line"/>
+      <point x="484.65013" y="1111.2" type="line"/>
+      <point x="384.65013" y="1011.2" type="line"/>
+      <point x="335.34987" y="1011.2" type="line"/>
+      <point x="235.34987" y="1111.2" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asterisk" format="2">
+  <advance width="720"/>
+  <unicode hex="002A"/>
+  <outline>
+    <contour>
+      <point x="292" y="550" type="line"/>
+      <point x="292" y="50" type="line"/>
+      <point x="428" y="50" type="line"/>
+      <point x="428" y="550" type="line"/>
+    </contour>
+    <contour>
+      <point x="135.93629" y="138.36177" type="line"/>
+      <point x="222.7712" y="138.36177" type="line"/>
+      <point x="584.06371" y="355.13728" type="line"/>
+      <point x="584.06371" y="461.63823" type="line"/>
+      <point x="497.2288" y="461.63823" type="line"/>
+      <point x="135.93629" y="244.86272" type="line"/>
+    </contour>
+    <contour>
+      <point x="135.93629" y="461.63823" type="line"/>
+      <point x="135.93629" y="355.13728" type="line"/>
+      <point x="497.2288" y="138.36177" type="line"/>
+      <point x="584.06371" y="138.36177" type="line"/>
+      <point x="584.06371" y="244.86272" type="line"/>
+      <point x="222.7712" y="461.63823" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

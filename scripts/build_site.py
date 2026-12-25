@@ -31,6 +31,7 @@ from kibernetyk_mono_font_builder.core.config import (
     WEIGHT_STYLE_NAMES,
     WEIGHT_WIDTHS,
 )
+from kibernetyk_mono_font_builder.glyphs.latin import VIETNAMESE_BUILDERS
 
 
 def character_category(character: str) -> str:
@@ -42,6 +43,8 @@ def character_category(character: str) -> str:
         return "numbers"
     if "CYRILLIC" in name:
         return "cyrillic"
+    if category.startswith("L") and character in VIETNAMESE_BUILDERS:
+        return "vietnamese"
     if "LATIN" in name:
         return "latin"
     return "symbols"
@@ -148,7 +151,7 @@ def main() -> None:
         "stylisticSetCount": len(stylistic_sets),
         "scripts": scripts,
         "download": "./assets/downloads/KibernetykMono.zip",
-        "downloadDescription": f"{weight_label} · TTF · {options.release}",
+        "downloadDescription": f"{options.release} · TTF · {weight_label}",
     }
     (assets / "fonts.css").write_text("\n".join(css), encoding="utf-8")
     # A normal script also works when index.html is opened directly as a file.

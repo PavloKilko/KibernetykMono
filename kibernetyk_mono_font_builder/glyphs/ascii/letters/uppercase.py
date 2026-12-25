@@ -395,6 +395,7 @@ def build_O(width: float) -> GlyphDefinition:
     diagonal_offset = (math.sqrt(2) - 1) * radius
 
     glyph = init_glyph("O", "O")
+    glyph.set_anchor("horn", (400, 800 - radius))
     glyph.add(
         polyline(
             width,
@@ -612,6 +613,7 @@ def build_U(width: float) -> GlyphDefinition:
     diagonal_offset = (math.sqrt(2) - 1) * radius
 
     glyph = init_glyph("U", "U")
+    glyph.set_anchor("horn", (600 - radius, 800 - radius))
     glyph.add(
         polyline(
             width,

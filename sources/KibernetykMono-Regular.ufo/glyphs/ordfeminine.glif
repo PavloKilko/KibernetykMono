@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ordfeminine" format="2">
+  <advance width="720"/>
+  <unicode hex="00AA"/>
+  <outline>
+    <contour>
+      <point x="210" y="708.33333" type="line"/>
+      <point x="245.35534" y="708.33333" type="line"/>
+      <point x="287.02201" y="750" type="line"/>
+      <point x="432.97799" y="750" type="line"/>
+      <point x="460" y="722.97799" type="line"/>
+      <point x="460" y="500" type="line"/>
+      <point x="510" y="500" type="line"/>
+      <point x="510" y="743.68867" type="line"/>
+      <point x="453.68867" y="800" type="line"/>
+      <point x="266.31133" y="800" type="line"/>
+      <point x="210" y="743.68867" type="line"/>
+    </contour>
+    <contour>
+      <point x="510" y="633.33333" type="line"/>
+      <point x="474.64466" y="633.33333" type="line"/>
+      <point x="391.31133" y="550" type="line"/>
+      <point x="287.02201" y="550" type="line"/>
+      <point x="260" y="577.02201" type="line"/>
+      <point x="260" y="597.97799" type="line"/>
+      <point x="287.02201" y="625" type="line"/>
+      <point x="510" y="625" type="line"/>
+      <point x="510" y="675" type="line"/>
+      <point x="266.31133" y="675" type="line"/>
+      <point x="210" y="618.68867" type="line"/>
+      <point x="210" y="556.31133" type="line"/>
+      <point x="266.31133" y="500" type="line"/>
+      <point x="412.02201" y="500" type="line"/>
+      <point x="510" y="597.97799" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

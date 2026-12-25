@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="trademark" format="2">
+  <advance width="720"/>
+  <unicode hex="2122"/>
+  <outline>
+    <contour>
+      <point x="457.6" y="450" type="line"/>
+      <point x="457.6" y="704.8" type="line"/>
+      <point x="384.69395" y="704.8" type="line"/>
+      <point x="485.89395" y="554.8" type="line"/>
+      <point x="536.50605" y="554.8" type="line"/>
+      <point x="637.70605" y="704.8" type="line"/>
+      <point x="564.8" y="704.8" type="line"/>
+      <point x="564.8" y="450" type="line"/>
+      <point x="660" y="450" type="line"/>
+      <point x="660" y="800" type="line"/>
+      <point x="587.09395" y="800" type="line"/>
+      <point x="485.89395" y="650" type="line"/>
+      <point x="536.50605" y="650" type="line"/>
+      <point x="435.30605" y="800" type="line"/>
+      <point x="362.4" y="800" type="line"/>
+      <point x="362.4" y="450" type="line"/>
+    </contour>
+    <contour>
+      <point x="60" y="704.8" type="line"/>
+      <point x="310" y="704.8" type="line"/>
+      <point x="310" y="800" type="line"/>
+      <point x="60" y="800" type="line"/>
+    </contour>
+    <contour>
+      <point x="137.4" y="800" type="line"/>
+      <point x="137.4" y="450" type="line"/>
+      <point x="232.6" y="450" type="line"/>
+      <point x="232.6" y="800" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

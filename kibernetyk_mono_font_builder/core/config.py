@@ -2,10 +2,10 @@
 
 FAMILY_NAME = "Kibernetyk Mono"
 ROUNDED_FAMILY_NAME = f"{FAMILY_NAME} Rounded"
-RELEASE_VERSION = "1.0.3"
+RELEASE_VERSION = "1.1.1"
 # OpenType name ID 5 and head.fontRevision use MAJOR.MINOR notation.
 # Version 0.901 corresponds to the project release tag v0.9.1.
-VERSION = "1.003"
+VERSION = "1.101"
 
 # Editable OpenType name-table metadata. Fill in the blank values before a
 # public release; blank entries are omitted from generated fonts.
@@ -27,16 +27,19 @@ FONT_METADATA = {
 UNITS_PER_EM = 1000
 X_HEIGHT = 600
 CAP_HEIGHT = 800
-# Vertical cell metrics include room for accents; they do not scale outlines.
-ASCENDER = 848
-DESCENDER = -200
 # The monospaced cell width. Rendered outlines are centered inside this cell;
 # increasing it adds equal left/right space without changing glyph geometry.
 ADVANCE_WIDTH = 720
 GLYPH_CENTER_X = 300
 VERTICAL_BOX_TOP = 1000
 VERTICAL_BOX_BOTTOM = -200
-LINE_GAP = 1200 - (ASCENDER - DESCENDER)
+# Keep the 1200-unit line advance and align it with the terminal graphics.
+ASCENDER = VERTICAL_BOX_TOP
+DESCENDER = VERTICAL_BOX_BOTTOM
+LINE_GAP = 0
+# Windows clipping bounds cover stacked tones and below-base marks in all weights.
+WIN_ASCENT = 1300
+WIN_DESCENT = 450
 
 # Rounded-outline controls. The radius follows the selected stroke width, and
 # the curve is sampled because the reference renderer outputs polygons.

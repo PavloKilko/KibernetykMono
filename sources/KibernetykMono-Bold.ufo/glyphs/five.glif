@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="five" format="2">
+  <advance width="720"/>
+  <unicode hex="0035"/>
+  <outline>
+    <contour>
+      <point x="660" y="800" type="line"/>
+      <point x="60" y="800" type="line"/>
+      <point x="60" y="432" type="line"/>
+      <point x="160" y="332" type="line"/>
+      <point x="503.66696" y="332" type="line"/>
+      <point x="524" y="311.66696" type="line"/>
+      <point x="524" y="206.33304" type="line"/>
+      <point x="453.66696" y="136" type="line"/>
+      <point x="266.33304" y="136" type="line"/>
+      <point x="156.16652" y="246.16652" type="line"/>
+      <point x="60" y="246.16652" type="line"/>
+      <point x="60" y="150" type="line"/>
+      <point x="210" y="0" type="line"/>
+      <point x="510" y="0" type="line"/>
+      <point x="660" y="150" type="line"/>
+      <point x="660" y="368" type="line"/>
+      <point x="560" y="468" type="line"/>
+      <point x="216.33304" y="468" type="line"/>
+      <point x="196" y="488.33304" type="line"/>
+      <point x="196" y="664" type="line"/>
+      <point x="660" y="664" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

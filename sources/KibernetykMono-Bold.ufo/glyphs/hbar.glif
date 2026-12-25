@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbar" format="2">
+  <advance width="720"/>
+  <unicode hex="0127"/>
+  <anchor x="360" y="875" name="top"/>
+  <anchor x="360" y="600" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="196" y="0" type="line"/>
+      <point x="196" y="875" type="line"/>
+      <point x="60" y="875" type="line"/>
+      <point x="60" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="60" y="353.83348" type="line"/>
+      <point x="156.16652" y="353.83348" type="line"/>
+      <point x="266.33304" y="464" type="line"/>
+      <point x="453.66696" y="464" type="line"/>
+      <point x="524" y="393.66696" type="line"/>
+      <point x="524" y="0" type="line"/>
+      <point x="660" y="0" type="line"/>
+      <point x="660" y="450" type="line"/>
+      <point x="510" y="600" type="line"/>
+      <point x="210" y="600" type="line"/>
+      <point x="60" y="450" type="line"/>
+    </contour>
+    <contour>
+      <point x="-40" y="657" type="line"/>
+      <point x="310" y="657" type="line"/>
+      <point x="310" y="793" type="line"/>
+      <point x="-40" y="793" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

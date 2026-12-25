@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Decyrillic" format="2">
+  <advance width="720"/>
+  <unicode hex="0414"/>
+  <anchor x="360" y="800" name="top"/>
+  <anchor x="360" y="800" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="124" y="-150" type="line"/>
+      <point x="124" y="0" type="line"/>
+      <point x="596" y="0" type="line"/>
+      <point x="596" y="-150" type="line"/>
+      <point x="660" y="-150" type="line"/>
+      <point x="660" y="64" type="line"/>
+      <point x="60" y="64" type="line"/>
+      <point x="60" y="-150" type="line"/>
+    </contour>
+    <contour>
+      <point x="94" y="0" type="line"/>
+      <point x="145.77709" y="0" type="line"/>
+      <point x="191.4403" y="91.32642" type="line"/>
+      <point x="239.69431" y="736" type="line"/>
+      <point x="546" y="736" type="line"/>
+      <point x="546" y="0" type="line"/>
+      <point x="610" y="0" type="line"/>
+      <point x="610" y="800" type="line"/>
+      <point x="180.30569" y="800" type="line"/>
+      <point x="128.5597" y="108.67358" type="line"/>
+      <point x="94" y="39.55418" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

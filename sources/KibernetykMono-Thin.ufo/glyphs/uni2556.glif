@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2556" format="2">
+  <advance width="720"/>
+  <unicode hex="2556"/>
+  <outline>
+    <contour>
+      <point x="270.4" y="422.4" type="line"/>
+      <point x="270.4" y="-305" type="line"/>
+      <point x="315.2" y="-305" type="line"/>
+      <point x="315.2" y="422.4" type="line"/>
+    </contour>
+    <contour>
+      <point x="404.8" y="422.4" type="line"/>
+      <point x="404.8" y="-305" type="line"/>
+      <point x="449.6" y="-305" type="line"/>
+      <point x="449.6" y="422.4" type="line"/>
+    </contour>
+    <contour>
+      <point x="449.6" y="422.4" type="line"/>
+      <point x="-45" y="422.4" type="line"/>
+      <point x="-45" y="377.6" type="line"/>
+      <point x="449.6" y="377.6" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

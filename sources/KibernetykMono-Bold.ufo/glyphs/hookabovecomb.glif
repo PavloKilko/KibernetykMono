@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hookabovecomb" format="2">
+  <unicode hex="0309"/>
+  <anchor x="0" y="0" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-57.8" y="88.8" type="line"/>
+      <point x="23.94154" y="88.8" type="line"/>
+      <point x="157.8" y="222.65846" type="line"/>
+      <point x="157.8" y="320.54154" type="line"/>
+      <point x="73.94154" y="404.4" type="line"/>
+      <point x="-73.94154" y="404.4" type="line"/>
+      <point x="-157.8" y="320.54154" type="line"/>
+      <point x="-157.8" y="238.8" type="line"/>
+      <point x="-76.05846" y="238.8" type="line"/>
+      <point x="-26.05846" y="288.8" type="line"/>
+      <point x="26.05846" y="288.8" type="line"/>
+      <point x="42.2" y="272.65846" type="line"/>
+      <point x="42.2" y="270.54154" type="line"/>
+      <point x="-57.8" y="170.54154" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

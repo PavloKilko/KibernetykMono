@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb" format="2">
+  <unicode hex="0306"/>
+  <anchor x="0" y="0" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-178.8" y="278.8" type="line"/>
+      <point x="-178.8" y="238.07065" type="line"/>
+      <point x="-61.92935" y="121.2" type="line"/>
+      <point x="61.92935" y="121.2" type="line"/>
+      <point x="178.8" y="238.07065" type="line"/>
+      <point x="178.8" y="278.8" type="line"/>
+      <point x="138.07065" y="278.8" type="line"/>
+      <point x="38.07065" y="178.8" type="line"/>
+      <point x="-38.07065" y="178.8" type="line"/>
+      <point x="-138.07065" y="278.8" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

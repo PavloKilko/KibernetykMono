@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acute" format="2">
+  <advance width="720"/>
+  <unicode hex="00B4"/>
+  <outline>
+    <contour>
+      <point x="298.8" y="688.8" type="line"/>
+      <point x="385.34987" y="688.8" type="line"/>
+      <point x="521.2" y="824.65013" type="line"/>
+      <point x="521.2" y="911.2" type="line"/>
+      <point x="434.65013" y="911.2" type="line"/>
+      <point x="298.8" y="775.34987" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

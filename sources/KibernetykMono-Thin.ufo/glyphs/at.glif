@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="at" format="2">
+  <advance width="720"/>
+  <unicode hex="0040"/>
+  <outline>
+    <contour>
+      <point x="660" y="0" type="line"/>
+      <point x="660" y="650" type="line"/>
+      <point x="510" y="800" type="line"/>
+      <point x="210" y="800" type="line"/>
+      <point x="60" y="650" type="line"/>
+      <point x="60" y="-100" type="line"/>
+      <point x="160" y="-200" type="line"/>
+      <point x="548.07065" y="-200" type="line"/>
+      <point x="660" y="-200" type="line"/>
+      <point x="660" y="-142.4" type="line"/>
+      <point x="548.07065" y="-142.4" type="line"/>
+      <point x="183.8587" y="-142.4" type="line"/>
+      <point x="117.6" y="-76.1413" type="line"/>
+      <point x="117.6" y="626.1413" type="line"/>
+      <point x="233.8587" y="742.4" type="line"/>
+      <point x="486.1413" y="742.4" type="line"/>
+      <point x="602.4" y="626.1413" type="line"/>
+      <point x="602.4" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="660" y="190.72935" type="line"/>
+      <point x="619.27065" y="190.72935" type="line"/>
+      <point x="486.1413" y="57.6" type="line"/>
+      <point x="360" y="57.6" type="line"/>
+      <point x="288.8" y="128.8" type="line"/>
+      <point x="288.8" y="300" type="line"/>
+      <point x="360" y="371.2" type="line"/>
+      <point x="485.83277" y="371.2" type="line"/>
+      <point x="618.96213" y="233.12935" type="line"/>
+      <point x="660" y="233.12935" type="line"/>
+      <point x="660" y="273.5525" type="line"/>
+      <point x="510.30852" y="428.8" type="line"/>
+      <point x="336.1413" y="428.8" type="line"/>
+      <point x="231.2" y="323.8587" type="line"/>
+      <point x="231.2" y="104.9413" type="line"/>
+      <point x="336.1413" y="0" type="line"/>
+      <point x="510" y="0" type="line"/>
+      <point x="660" y="150" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

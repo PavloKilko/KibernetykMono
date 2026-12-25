@@ -43,6 +43,11 @@ def _parse_arguments(arguments: Sequence[str] | None) -> argparse.Namespace:
 
     selection = parser.add_mutually_exclusive_group()
     selection.add_argument(
+        "--vietnamese",
+        action="store_true",
+        help="retained for compatibility, Vietnamese is included by default",
+    )
+    selection.add_argument(
         "--glyph",
         dest="glyphs",
         action="append",
@@ -85,7 +90,7 @@ def main(arguments: Sequence[str] | None = None) -> int:
     options = _parse_arguments(arguments)
     if options.list_groups:
         for group_name, group in GLYPH_REGISTRY.groups.items():
-            selectors = " ".join(repr(selector) for selector in group.builders)
+            selectors = " ".join(map(repr, group.selectors))
             print(f"{group_name}: {selectors}")
         return 0
 

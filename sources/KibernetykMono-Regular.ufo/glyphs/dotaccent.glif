@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaccent" format="2">
+  <advance width="720"/>
+  <unicode hex="02D9"/>
+  <outline>
+    <contour>
+      <point x="297.5" y="737.5" type="line"/>
+      <point x="422.5" y="737.5" type="line"/>
+      <point x="422.5" y="862.5" type="line"/>
+      <point x="297.5" y="862.5" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

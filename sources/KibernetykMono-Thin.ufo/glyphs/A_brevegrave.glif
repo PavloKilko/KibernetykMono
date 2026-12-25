@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abrevegrave" format="2">
+  <advance width="720"/>
+  <unicode hex="1EB0"/>
+  <anchor x="360" y="800" name="top"/>
+  <anchor x="360" y="800" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="124" y="0" type="line"/>
+      <point x="124" y="623.49033" type="line"/>
+      <point x="236.50967" y="736" type="line"/>
+      <point x="483.49033" y="736" type="line"/>
+      <point x="596" y="623.49033" type="line"/>
+      <point x="596" y="0" type="line"/>
+      <point x="660" y="0" type="line"/>
+      <point x="660" y="650" type="line"/>
+      <point x="510" y="800" type="line"/>
+      <point x="210" y="800" type="line"/>
+      <point x="60" y="650" type="line"/>
+      <point x="60" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="60" y="368" type="line"/>
+      <point x="660" y="368" type="line"/>
+      <point x="660" y="432" type="line"/>
+      <point x="60" y="432" type="line"/>
+    </contour>
+    <contour>
+      <point x="216.96" y="961.08" type="line"/>
+      <point x="216.96" y="928.49652" type="line"/>
+      <point x="310.45652" y="835" type="line"/>
+      <point x="409.54348" y="835" type="line"/>
+      <point x="503.04" y="928.49652" type="line"/>
+      <point x="503.04" y="961.08" type="line"/>
+      <point x="470.45652" y="961.08" type="line"/>
+      <point x="390.45652" y="881.08" type="line"/>
+      <point x="329.54348" y="881.08" type="line"/>
+      <point x="249.54348" y="961.08" type="line"/>
+    </contour>
+    <contour>
+      <point x="250.21174" y="1117.16" type="line"/>
+      <point x="250.21174" y="1084.57652" type="line"/>
+      <point x="343.70826" y="991.08" type="line"/>
+      <point x="376.29174" y="991.08" type="line"/>
+      <point x="376.29174" y="1023.66348" type="line"/>
+      <point x="282.79522" y="1117.16" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

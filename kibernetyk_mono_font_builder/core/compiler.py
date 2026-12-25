@@ -25,8 +25,8 @@ from .config import (
     ROUNDED_FAMILY_NAME,
     UNITS_PER_EM,
     VERSION,
-    VERTICAL_BOX_BOTTOM,
-    VERTICAL_BOX_TOP,
+    WIN_ASCENT,
+    WIN_DESCENT,
     WEIGHT_CLASSES,
     WEIGHT_STYLE_NAMES,
     X_HEIGHT,
@@ -89,9 +89,62 @@ def _anchor_literal(point: tuple[float, float]) -> str:
     return f"<anchor {otRound(point[0])} {otRound(point[1])}>"
 
 
+def _accent_components(glyphs: Sequence[GlyphDefinition]):
+    """Resolve the same base and mark for outlines and ccmp shaping."""
+    glyphs_by_codepoint = {
+        glyph.codepoint: glyph
+        for glyph in glyphs
+        if glyph.codepoint is not None
+    }
+    dotless_bases: dict[int, GlyphDefinition] = {}
+    for dotted_codepoint, dotless_codepoint in ((0x0069, 0x0131), (0x006A, 0x0237)):
+        dotted = glyphs_by_codepoint.get(dotted_codepoint)
+        dotless = glyphs_by_codepoint.get(dotless_codepoint)
+        if (
+            dotted is not None
+            and dotted.objects
+            and dotless is not None
+            and dotless.objects
+            and "top" in dotless.anchors
+        ):
+            dotless_bases[dotted_codepoint] = dotless
+
+    top_classes = ("top", "topdot")
+    components = {}
+    for glyph in glyphs:
+        if glyph.codepoint is None or glyph.objects:
+            continue
+        characters = unicodedata.normalize("NFD", chr(glyph.codepoint))
+        if len(characters) > 2:
+            # Reuse a drawn intermediate base, such as Ơ with a tone mark.
+            characters = unicodedata.normalize("NFC", characters[:-1]) + characters[-1]
+        if len(characters) != 2:
+            continue
+        base = glyphs_by_codepoint.get(ord(characters[0]))
+        mark = glyphs_by_codepoint.get(ord(characters[1]))
+        if (
+            base is None
+            or mark is None
+            or not base.objects
+            or not mark.objects
+            or mark.mark_class is None
+            or mark.mark_anchor is None
+            or mark.mark_class not in base.anchors
+        ):
+            continue
+        if mark.mark_class in top_classes:
+            base = dotless_bases.get(base.codepoint, base)
+        components[glyph.name] = (base, mark)
+    return components, {
+        glyphs_by_codepoint[cp].name: base for cp, base in dotless_bases.items()
+    }
+
+
 def _layout_feature_text(
     glyphs: Sequence[GlyphDefinition],
     rounded: bool | None = None,
+    *,
+    include_mark: bool = True,
 ) -> str | None:
     glyphs_by_name = {glyph.name: glyph for glyph in glyphs}
     language_systems: list[str] = []
@@ -168,24 +221,8 @@ def _layout_feature_text(
         feature_classes[mark_class] = feature_class
         used_feature_classes[feature_class] = mark_class
 
-    glyphs_by_codepoint = {
-        glyph.codepoint: glyph
-        for glyph in glyphs
-        if glyph.codepoint is not None
-    }
-    dotless_bases: dict[int, GlyphDefinition] = {}
-    for dotted_codepoint, dotless_codepoint in ((0x0069, 0x0131), (0x006A, 0x0237)):
-        dotted = glyphs_by_codepoint.get(dotted_codepoint)
-        dotless = glyphs_by_codepoint.get(dotless_codepoint)
-        if (
-            dotted is not None
-            and dotted.objects
-            and dotless is not None
-            and dotless.objects
-            and "top" in dotless.anchors
-        ):
-            dotless_bases[dotted_codepoint] = dotless
-
+    components, dotless_bases = _accent_components(glyphs)
+    top_classes = ("top", "topdot")
     ccmp_rules: list[str] = []
     caron_alternate_glyphs = {
         "L",
@@ -202,47 +239,33 @@ def _layout_feature_text(
         ccmp_rules.append(
             "  sub [L d l t] caroncomb' by caroncomb.alt;"
         )
-    for glyph in glyphs:
-        if glyph.codepoint is None or glyph.objects:
-            continue
-        characters = unicodedata.normalize("NFD", chr(glyph.codepoint))
-        if len(characters) != 2:
-            continue
-        base = glyphs_by_codepoint.get(ord(characters[0]))
-        mark = glyphs_by_codepoint.get(ord(characters[1]))
-        if (
-            base is None
-            or mark is None
-            or not base.objects
-            or not mark.objects
-            or mark.mark_class is None
-            or mark.mark_anchor is None
-            or mark.mark_class not in base.anchors
-        ):
-            continue
-        if mark.mark_class == "top":
-            base = dotless_bases.get(base.codepoint, base)
-        ccmp_rules.append(
-            f"  sub {glyph.name} by {base.name} {mark.name};"
-        )
+    for name, (base, mark) in components.items():
+        ccmp_rules.append(f"  sub {name} by {base.name} {mark.name};")
 
     # Also handle typed combining sequences, including a bottom mark before
     # the top accent. Plain i/j and bottom-only accents keep their dots.
-    top_marks = [mark.name for mark in mark_groups.get("top", ()) if mark.objects]
+    top_marks = [
+        mark.name
+        for mark_class in top_classes
+        for mark in mark_groups.get(mark_class, ())
+        if mark.objects
+    ]
     if top_marks and dotless_bases:
         sections.append(f"@DOTLESS_TOP_MARKS = [{' '.join(top_marks)}];")
         ccmp_rules.extend((
             "  lookup DotlessBeforeTopMark {",
             "    lookupflag UseMarkFilteringSet @DOTLESS_TOP_MARKS;",
         ))
-        for codepoint, dotless in dotless_bases.items():
-            dotted = glyphs_by_codepoint[codepoint]
+        for dotted, dotless in dotless_bases.items():
             ccmp_rules.append(
-                f"    sub {dotted.name}' @DOTLESS_TOP_MARKS by {dotless.name};"
+                f"    sub {dotted}' @DOTLESS_TOP_MARKS by {dotless.name};"
             )
         ccmp_rules.append("  } DotlessBeforeTopMark;")
     if ccmp_rules:
         sections.append("\n".join(("feature ccmp {", *ccmp_rules, "} ccmp;")))
+
+    if not include_mark:
+        return "\n".join(sections) or None
 
     mark_lines: list[str] = []
     for mark_class, marks in mark_groups.items():
@@ -400,6 +423,19 @@ def build_ttf(
         }
     )
 
+    # Keep precomposed letters visible in editors and renderers without GSUB.
+    components, _ = _accent_components(glyphs)
+    for name, (base, mark) in components.items():
+        x, y = base.render_anchors(use_rounded)[mark.mark_class]
+        mx, my = mark.mark_anchor
+        dx, dy = otRound(x) - otRound(mx), otRound(y) - otRound(my)
+        pen = TTGlyphPen(glyph_outlines)
+        pen.addComponent(base.name, (1, 0, 0, 1, 0, 0))
+        pen.addComponent(mark.name, (1, 0, 0, 1, dx, dy))
+        glyph_outlines[name] = pen.glyph()
+        lsb = min(horizontal_metrics[base.name][1], horizontal_metrics[mark.name][1] + dx)
+        horizontal_metrics[name] = (horizontal_metrics[name][0], lsb)
+
     font = FontBuilder(UNITS_PER_EM, isTTF=True)
     font.font["head"].fontRevision = float(VERSION)
     font.font["head"].macStyle = mac_style
@@ -414,20 +450,21 @@ def build_ttf(
     )
     font.setupNameTable(name_table)
     font.setupOS2(
-        version=3,
+        version=4,
         usWeightClass=weight_class,
         usWidthClass=5,
         fsType=0,
-        fsSelection=fs_selection,
+        fsSelection=fs_selection | (1 << 7),  # USE_TYPO_METRICS
         achVendID="NONE",
         sTypoAscender=ASCENDER,
         sTypoDescender=DESCENDER,
         sTypoLineGap=LINE_GAP,
-        usWinAscent=VERTICAL_BOX_TOP,
-        usWinDescent=abs(VERTICAL_BOX_BOTTOM),
+        usWinAscent=WIN_ASCENT,
+        usWinDescent=WIN_DESCENT,
         sxHeight=X_HEIGHT,
         sCapHeight=CAP_HEIGHT,
     )
+    font.font["OS/2"].recalcCodePageRanges(font.font)
     font.font["OS/2"].panose.bFamilyType = 2
     font.font["OS/2"].panose.bProportion = 9
     font.setupPost(

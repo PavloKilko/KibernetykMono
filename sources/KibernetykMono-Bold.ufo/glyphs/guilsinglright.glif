@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guilsinglright" format="2">
+  <advance width="720"/>
+  <unicode hex="203A"/>
+  <outline>
+    <contour>
+      <point x="234.47926" y="614.90092" type="line"/>
+      <point x="234.47926" y="523.04781" type="line"/>
+      <point x="392" y="326.14689" type="line"/>
+      <point x="392" y="373.85311" type="line"/>
+      <point x="234.47926" y="176.95219" type="line"/>
+      <point x="234.47926" y="85.09908" type="line"/>
+      <point x="335.16175" y="85.09908" type="line"/>
+      <point x="528" y="326.14689" type="line"/>
+      <point x="528" y="373.85311" type="line"/>
+      <point x="335.16175" y="614.90092" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresis" format="2">
+  <advance width="720"/>
+  <unicode hex="00A8"/>
+  <outline>
+    <contour>
+      <point x="147.5" y="737.5" type="line"/>
+      <point x="272.5" y="737.5" type="line"/>
+      <point x="272.5" y="862.5" type="line"/>
+      <point x="147.5" y="862.5" type="line"/>
+    </contour>
+    <contour>
+      <point x="447.5" y="737.5" type="line"/>
+      <point x="572.5" y="737.5" type="line"/>
+      <point x="572.5" y="862.5" type="line"/>
+      <point x="447.5" y="862.5" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

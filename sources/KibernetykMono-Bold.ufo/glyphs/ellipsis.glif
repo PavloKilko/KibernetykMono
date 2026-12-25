@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ellipsis" format="2">
+  <advance width="720"/>
+  <unicode hex="2026"/>
+  <outline>
+    <contour>
+      <point x="25" y="0" type="line"/>
+      <point x="195" y="0" type="line"/>
+      <point x="195" y="170" type="line"/>
+      <point x="25" y="170" type="line"/>
+    </contour>
+    <contour>
+      <point x="275" y="0" type="line"/>
+      <point x="445" y="0" type="line"/>
+      <point x="445" y="170" type="line"/>
+      <point x="275" y="170" type="line"/>
+    </contour>
+    <contour>
+      <point x="525" y="0" type="line"/>
+      <point x="695" y="0" type="line"/>
+      <point x="695" y="170" type="line"/>
+      <point x="525" y="170" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

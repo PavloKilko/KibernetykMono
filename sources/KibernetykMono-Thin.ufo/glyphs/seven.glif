@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven" format="2">
+  <advance width="720"/>
+  <unicode hex="0037"/>
+  <outline>
+    <contour>
+      <point x="60" y="736" type="line"/>
+      <point x="596" y="736" type="line"/>
+      <point x="596" y="638.32133" type="line"/>
+      <point x="328" y="414.988" type="line"/>
+      <point x="328" y="0" type="line"/>
+      <point x="392" y="0" type="line"/>
+      <point x="392" y="385.012" type="line"/>
+      <point x="660" y="608.34534" type="line"/>
+      <point x="660" y="800" type="line"/>
+      <point x="60" y="800" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

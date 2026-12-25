@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macron" format="2">
+  <advance width="720"/>
+  <unicode hex="00AF"/>
+  <outline>
+    <contour>
+      <point x="213.2" y="721.2" type="line"/>
+      <point x="506.8" y="721.2" type="line"/>
+      <point x="506.8" y="778.8" type="line"/>
+      <point x="213.2" y="778.8" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

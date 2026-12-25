@@ -102,7 +102,7 @@ def _closed_polyline_polygon(obj: Any) -> GlyphPolygon | None:
     return GlyphPolygon(width=obj.width, points=tuple(obj.points[:-1]))
 
 
-def _render_polygon(obj: GlyphPolygon, *, rounded: bool) -> list[Any]:
+def _polygon_contours(obj: GlyphPolygon, *, rounded: bool) -> list[list[Any]]:
     dots = [PRERENDER.Dot(x=x, y=y, w=obj.width) for x, y in obj.points]
     segments = [
         PRERENDER.calculate_vector_lines(dot, dots[(index + 1) % len(dots)])
@@ -144,11 +144,19 @@ def _render_polygon(obj: GlyphPolygon, *, rounded: bool) -> list[Any]:
     # overlapping filled strokes additive under the non-zero fill rule.
     outer_outline = _with_winding(outer_outline, clockwise=True)
     if obj.fill:
-        return outer_outline
+        return [outer_outline]
 
     if rounded:
         inner_outline = _round_outline(inner_outline, radius)
     inner_outline = _with_winding(inner_outline, clockwise=False)
+    return [outer_outline, inner_outline]
+
+
+def _render_polygon(obj: GlyphPolygon, *, rounded: bool) -> list[Any]:
+    contours = _polygon_contours(obj, rounded=rounded)
+    if len(contours) == 1:
+        return contours[0]
+    outer_outline, inner_outline = contours
 
     # A zero-area bridge lets the existing SVG polygon writer represent the
     # counter. Outline overlap removal later separates both canonical contours.
@@ -176,6 +184,13 @@ def _render_polygon(obj: GlyphPolygon, *, rounded: bool) -> list[Any]:
         *inner_outline,
         inner_outline[0],
     ]
+
+
+def stroke_contours(obj: Any) -> list[list[Any]]:
+    """Keep outer and inner paths separate for editable angular masters."""
+    if isinstance(obj, GlyphPolygon):
+        return _polygon_contours(obj, rounded=False)
+    return [render_glyph_object(obj)]
 
 
 def render_glyph_object(obj: Any, *, rounded: bool = False) -> list[Any]:

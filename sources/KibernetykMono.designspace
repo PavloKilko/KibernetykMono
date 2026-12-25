@@ -1,0 +1,197 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="700" default="400"/>
+  </axes>
+  <sources>
+    <source filename="KibernetykMono-Thin.ufo" name="Kibernetyk Mono Thin" familyname="Kibernetyk Mono" stylename="Thin">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="KibernetykMono-Regular.ufo" name="Kibernetyk Mono Regular" familyname="Kibernetyk Mono" stylename="Regular">
+      <lib copy="1"/>
+      <groups copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="KibernetykMono-Bold.ufo" name="Kibernetyk Mono Bold" familyname="Kibernetyk Mono" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Kibernetyk Mono Thin" familyname="Kibernetyk Mono" stylename="Thin" filename="instance_ufos/KibernetykMono-Thin.ufo" postscriptfontname="KibernetykMono-Thin" stylemapfamilyname="Kibernetyk Mono Thin" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+      <lib>
+        <dict>
+          <key>com.schriftgestaltung.customParameters</key>
+          <array>
+            <array>
+              <string>uniqueID</string>
+              <string>1.101;NONE;KibernetykMono-Thin</string>
+            </array>
+            <array>
+              <string>preferredFamilyName</string>
+              <string>Kibernetyk Mono</string>
+            </array>
+            <array>
+              <string>preferredSubfamilyName</string>
+              <string>Thin</string>
+            </array>
+          </array>
+        </dict>
+      </lib>
+    </instance>
+    <instance name="Kibernetyk Mono ExtraLight" familyname="Kibernetyk Mono" stylename="ExtraLight" filename="instance_ufos/KibernetykMono-ExtraLight.ufo" postscriptfontname="KibernetykMono-ExtraLight" stylemapfamilyname="Kibernetyk Mono ExtraLight" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+      <lib>
+        <dict>
+          <key>com.schriftgestaltung.customParameters</key>
+          <array>
+            <array>
+              <string>uniqueID</string>
+              <string>1.101;NONE;KibernetykMono-ExtraLight</string>
+            </array>
+            <array>
+              <string>preferredFamilyName</string>
+              <string>Kibernetyk Mono</string>
+            </array>
+            <array>
+              <string>preferredSubfamilyName</string>
+              <string>ExtraLight</string>
+            </array>
+          </array>
+        </dict>
+      </lib>
+    </instance>
+    <instance name="Kibernetyk Mono Light" familyname="Kibernetyk Mono" stylename="Light" filename="instance_ufos/KibernetykMono-Light.ufo" postscriptfontname="KibernetykMono-Light" stylemapfamilyname="Kibernetyk Mono Light" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+      <lib>
+        <dict>
+          <key>com.schriftgestaltung.customParameters</key>
+          <array>
+            <array>
+              <string>uniqueID</string>
+              <string>1.101;NONE;KibernetykMono-Light</string>
+            </array>
+            <array>
+              <string>preferredFamilyName</string>
+              <string>Kibernetyk Mono</string>
+            </array>
+            <array>
+              <string>preferredSubfamilyName</string>
+              <string>Light</string>
+            </array>
+          </array>
+        </dict>
+      </lib>
+    </instance>
+    <instance name="Kibernetyk Mono Regular" familyname="Kibernetyk Mono" stylename="Regular" filename="instance_ufos/KibernetykMono-Regular.ufo" postscriptfontname="KibernetykMono-Regular" stylemapfamilyname="Kibernetyk Mono" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+      <lib>
+        <dict>
+          <key>com.schriftgestaltung.customParameters</key>
+          <array>
+            <array>
+              <string>uniqueID</string>
+              <string>1.101;NONE;KibernetykMono-Regular</string>
+            </array>
+            <array>
+              <string>preferredFamilyName</string>
+              <string>Kibernetyk Mono</string>
+            </array>
+            <array>
+              <string>preferredSubfamilyName</string>
+              <string>Regular</string>
+            </array>
+          </array>
+        </dict>
+      </lib>
+    </instance>
+    <instance name="Kibernetyk Mono Medium" familyname="Kibernetyk Mono" stylename="Medium" filename="instance_ufos/KibernetykMono-Medium.ufo" postscriptfontname="KibernetykMono-Medium" stylemapfamilyname="Kibernetyk Mono Medium" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+      <lib>
+        <dict>
+          <key>com.schriftgestaltung.customParameters</key>
+          <array>
+            <array>
+              <string>uniqueID</string>
+              <string>1.101;NONE;KibernetykMono-Medium</string>
+            </array>
+            <array>
+              <string>preferredFamilyName</string>
+              <string>Kibernetyk Mono</string>
+            </array>
+            <array>
+              <string>preferredSubfamilyName</string>
+              <string>Medium</string>
+            </array>
+          </array>
+        </dict>
+      </lib>
+    </instance>
+    <instance name="Kibernetyk Mono SemiBold" familyname="Kibernetyk Mono" stylename="SemiBold" filename="instance_ufos/KibernetykMono-SemiBold.ufo" postscriptfontname="KibernetykMono-SemiBold" stylemapfamilyname="Kibernetyk Mono SemiBold" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+      <lib>
+        <dict>
+          <key>com.schriftgestaltung.customParameters</key>
+          <array>
+            <array>
+              <string>uniqueID</string>
+              <string>1.101;NONE;KibernetykMono-SemiBold</string>
+            </array>
+            <array>
+              <string>preferredFamilyName</string>
+              <string>Kibernetyk Mono</string>
+            </array>
+            <array>
+              <string>preferredSubfamilyName</string>
+              <string>SemiBold</string>
+            </array>
+          </array>
+        </dict>
+      </lib>
+    </instance>
+    <instance name="Kibernetyk Mono Bold" familyname="Kibernetyk Mono" stylename="Bold" filename="instance_ufos/KibernetykMono-Bold.ufo" postscriptfontname="KibernetykMono-Bold" stylemapfamilyname="Kibernetyk Mono" stylemapstylename="bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+      <lib>
+        <dict>
+          <key>com.schriftgestaltung.customParameters</key>
+          <array>
+            <array>
+              <string>uniqueID</string>
+              <string>1.101;NONE;KibernetykMono-Bold</string>
+            </array>
+            <array>
+              <string>preferredFamilyName</string>
+              <string>Kibernetyk Mono</string>
+            </array>
+            <array>
+              <string>preferredSubfamilyName</string>
+              <string>Bold</string>
+            </array>
+          </array>
+        </dict>
+      </lib>
+    </instance>
+  </instances>
+</designspace>

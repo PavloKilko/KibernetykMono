@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uhorn" format="2">
+  <advance width="720"/>
+  <unicode hex="01AF"/>
+  <anchor x="360" y="800" name="top"/>
+  <anchor x="360" y="800" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="60" y="800" type="line"/>
+      <point x="60" y="150" type="line"/>
+      <point x="210" y="0" type="line"/>
+      <point x="510" y="0" type="line"/>
+      <point x="660" y="150" type="line"/>
+      <point x="660" y="800" type="line"/>
+      <point x="524" y="800" type="line"/>
+      <point x="524" y="206.33304" type="line"/>
+      <point x="453.66696" y="136" type="line"/>
+      <point x="266.33304" y="136" type="line"/>
+      <point x="196" y="206.33304" type="line"/>
+      <point x="196" y="800" type="line"/>
+    </contour>
+    <contour>
+      <point x="530.8" y="670.8" type="line"/>
+      <point x="617.34987" y="670.8" type="line"/>
+      <point x="753.2" y="806.65013" type="line"/>
+      <point x="753.2" y="943.2" type="line"/>
+      <point x="630.8" y="943.2" type="line"/>
+      <point x="630.8" y="857.34987" type="line"/>
+      <point x="530.8" y="757.34987" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

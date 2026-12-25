@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcaron" format="2">
+  <advance width="720"/>
+  <unicode hex="010F"/>
+  <anchor x="360" y="600" name="top"/>
+  <anchor x="360" y="600" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="660" y="246.16652" type="line"/>
+      <point x="563.83348" y="246.16652" type="line"/>
+      <point x="453.66696" y="136" type="line"/>
+      <point x="266.33304" y="136" type="line"/>
+      <point x="196" y="206.33304" type="line"/>
+      <point x="196" y="393.66696" type="line"/>
+      <point x="266.33304" y="464" type="line"/>
+      <point x="453.66696" y="464" type="line"/>
+      <point x="563.83348" y="353.83348" type="line"/>
+      <point x="660" y="353.83348" type="line"/>
+      <point x="660" y="450" type="line"/>
+      <point x="510" y="600" type="line"/>
+      <point x="210" y="600" type="line"/>
+      <point x="60" y="450" type="line"/>
+      <point x="60" y="150" type="line"/>
+      <point x="210" y="0" type="line"/>
+      <point x="510" y="0" type="line"/>
+      <point x="660" y="150" type="line"/>
+    </contour>
+    <contour>
+      <point x="660" y="0" type="line"/>
+      <point x="660" y="800" type="line"/>
+      <point x="524" y="800" type="line"/>
+      <point x="524" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="708.5" y="747" type="line"/>
+      <point x="861.5" y="747" type="line"/>
+      <point x="861.5" y="900" type="line"/>
+      <point x="708.5" y="900" type="line"/>
+    </contour>
+    <contour>
+      <point x="785" y="861.75" type="line"/>
+      <point x="785" y="726.09367" type="line"/>
+      <point x="769.90633" y="711" type="line"/>
+      <point x="708.5" y="711" type="line"/>
+      <point x="708.5" y="634.5" type="line"/>
+      <point x="801.59367" y="634.5" type="line"/>
+      <point x="861.5" y="694.40633" type="line"/>
+      <point x="861.5" y="861.75" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="horncomb" format="2">
+  <unicode hex="031B"/>
+  <anchor x="0" y="0" name="_horn"/>
+  <outline>
+    <contour>
+      <point x="-45" y="-45" type="line"/>
+      <point x="68.63961" y="-45" type="line"/>
+      <point x="195" y="81.36039" type="line"/>
+      <point x="195" y="195" type="line"/>
+      <point x="105" y="195" type="line"/>
+      <point x="105" y="118.63961" type="line"/>
+      <point x="31.36039" y="45" type="line"/>
+      <point x="-45" y="45" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

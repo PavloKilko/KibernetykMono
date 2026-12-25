@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Germandbls" format="2">
+  <advance width="720"/>
+  <unicode hex="1E9E"/>
+  <anchor x="360" y="800" name="top"/>
+  <anchor x="360" y="800" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="196" y="0" type="line"/>
+      <point x="196" y="593.66696" type="line"/>
+      <point x="266.33304" y="664" type="line"/>
+      <point x="524" y="664" type="line"/>
+      <point x="524" y="754.66667" type="line"/>
+      <point x="275" y="422.66667" type="line"/>
+      <point x="275" y="332" type="line"/>
+      <point x="453.66696" y="332" type="line"/>
+      <point x="524" y="261.66696" type="line"/>
+      <point x="524" y="156.33304" type="line"/>
+      <point x="503.66696" y="136" type="line"/>
+      <point x="260" y="136" type="line"/>
+      <point x="260" y="0" type="line"/>
+      <point x="560" y="0" type="line"/>
+      <point x="660" y="100" type="line"/>
+      <point x="660" y="318" type="line"/>
+      <point x="510" y="468" type="line"/>
+      <point x="411" y="468" type="line"/>
+      <point x="411" y="377.33333" type="line"/>
+      <point x="660" y="709.33333" type="line"/>
+      <point x="660" y="800" type="line"/>
+      <point x="210" y="800" type="line"/>
+      <point x="60" y="650" type="line"/>
+      <point x="60" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

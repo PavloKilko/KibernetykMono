@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="grave" format="2">
+  <advance width="720"/>
+  <unicode hex="0060"/>
+  <outline>
+    <contour>
+      <point x="190.08326" y="869.91674" type="line"/>
+      <point x="190.08326" y="773.75022" type="line"/>
+      <point x="433.75022" y="530.08326" type="line"/>
+      <point x="529.91674" y="530.08326" type="line"/>
+      <point x="529.91674" y="626.24978" type="line"/>
+      <point x="286.24978" y="869.91674" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

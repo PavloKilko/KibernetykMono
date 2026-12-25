@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zhedescendercyrillic" format="2">
+  <advance width="720"/>
+  <unicode hex="0496"/>
+  <anchor x="360" y="800" name="top"/>
+  <anchor x="360" y="800" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="60" y="800" type="line"/>
+      <point x="60" y="762.19729" type="line"/>
+      <point x="198" y="394.19729" type="line"/>
+      <point x="198" y="405.80271" type="line"/>
+      <point x="60" y="37.80271" type="line"/>
+      <point x="60" y="0" type="line"/>
+      <point x="114.17601" y="0" type="line"/>
+      <point x="262" y="394.19729" type="line"/>
+      <point x="262" y="405.80271" type="line"/>
+      <point x="114.17601" y="800" type="line"/>
+    </contour>
+    <contour>
+      <point x="660" y="800" type="line"/>
+      <point x="605.82399" y="800" type="line"/>
+      <point x="458" y="405.80271" type="line"/>
+      <point x="458" y="394.19729" type="line"/>
+      <point x="605.82399" y="0" type="line"/>
+      <point x="671" y="0" type="line"/>
+      <point x="671" y="-200" type="line"/>
+      <point x="735" y="-200" type="line"/>
+      <point x="735" y="64" type="line"/>
+      <point x="650.17601" y="64" type="line"/>
+      <point x="522" y="405.80271" type="line"/>
+      <point x="522" y="394.19729" type="line"/>
+      <point x="660" y="762.19729" type="line"/>
+    </contour>
+    <contour>
+      <point x="328" y="800" type="line"/>
+      <point x="328" y="0" type="line"/>
+      <point x="392" y="0" type="line"/>
+      <point x="392" y="800" type="line"/>
+    </contour>
+    <contour>
+      <point x="198" y="368" type="line"/>
+      <point x="522" y="368" type="line"/>
+      <point x="522" y="432" type="line"/>
+      <point x="198" y="432" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

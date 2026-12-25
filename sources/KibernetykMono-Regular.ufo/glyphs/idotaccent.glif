@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idotaccent" format="2">
+  <advance width="720"/>
+  <outline>
+    <contour>
+      <point x="60" y="0" type="line"/>
+      <point x="660" y="0" type="line"/>
+      <point x="660" y="100" type="line"/>
+      <point x="60" y="100" type="line"/>
+    </contour>
+    <contour>
+      <point x="410" y="0" type="line"/>
+      <point x="410" y="600" type="line"/>
+      <point x="60" y="600" type="line"/>
+      <point x="60" y="500" type="line"/>
+      <point x="310" y="500" type="line"/>
+      <point x="310" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="297.5" y="737.5" type="line"/>
+      <point x="422.5" y="737.5" type="line"/>
+      <point x="422.5" y="862.5" type="line"/>
+      <point x="297.5" y="862.5" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

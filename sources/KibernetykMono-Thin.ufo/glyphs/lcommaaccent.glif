@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcommaaccent" format="2">
+  <advance width="720"/>
+  <unicode hex="013C"/>
+  <anchor x="360" y="600" name="top"/>
+  <anchor x="360" y="600" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="60" y="0" type="line"/>
+      <point x="660" y="0" type="line"/>
+      <point x="660" y="64" type="line"/>
+      <point x="60" y="64" type="line"/>
+    </contour>
+    <contour>
+      <point x="60" y="736" type="line"/>
+      <point x="328" y="736" type="line"/>
+      <point x="328" y="0" type="line"/>
+      <point x="392" y="0" type="line"/>
+      <point x="392" y="800" type="line"/>
+      <point x="60" y="800" type="line"/>
+    </contour>
+    <contour>
+      <point x="324" y="-200" type="line"/>
+      <point x="396" y="-200" type="line"/>
+      <point x="396" y="-128" type="line"/>
+      <point x="324" y="-128" type="line"/>
+    </contour>
+    <contour>
+      <point x="360" y="-146" type="line"/>
+      <point x="360" y="-249.54416" type="line"/>
+      <point x="324" y="-285.54416" type="line"/>
+      <point x="324" y="-285.54416" type="line"/>
+      <point x="324" y="-312.5" type="line"/>
+      <point x="347.95584" y="-312.5" type="line"/>
+      <point x="396" y="-264.45584" type="line"/>
+      <point x="396" y="-146" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

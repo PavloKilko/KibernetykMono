@@ -251,6 +251,9 @@
     );
     const grid = $("#glyph-grid");
     grid.replaceChildren();
+    if (glyphs.length && !glyphs.some((glyph) => glyph.codepoint === selected?.codepoint)) {
+      selectGlyph(glyphs[0]);
+    }
     for (const glyph of glyphs) {
       const button = document.createElement("button");
       button.type = "button";
@@ -323,10 +326,9 @@
     return;
   }
 
-  $("#weight-count").textContent = data.fonts.length;
+  $("#font-release").textContent = data.release.replace(/^v\.?(?=\d)/, "v.");
   $("#glyph-total").textContent = data.glyphCount;
-  $("#script-count").textContent = data.scripts.length;
-  $("#script-count").title = data.scripts.join(" and ");
+  $("#weight-count").textContent = data.fonts.length;
   $("#download-family").href = data.download;
   $("#download-description").textContent = data.downloadDescription;
   weight.replaceChildren(...data.fonts.map((font) => {

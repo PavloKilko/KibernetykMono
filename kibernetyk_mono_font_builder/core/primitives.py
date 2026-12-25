@@ -104,10 +104,9 @@ def init_glyph(
         raise ValueError("advance_width cannot be negative")
 
     glyph = GlyphDefinition(name, codepoint, advance_width)
-    if category == "Ll":
-        glyph.set_anchor("top", (GLYPH_CENTER_X, X_HEIGHT))
-    elif category == "Lu":
-        glyph.set_anchor("top", (GLYPH_CENTER_X, CAP_HEIGHT))
     if category in {"Ll", "Lu"}:
+        height = X_HEIGHT if category == "Ll" else CAP_HEIGHT
+        glyph.set_anchor("top", (GLYPH_CENTER_X, height))
+        glyph.set_anchor("topdot", (GLYPH_CENTER_X, height))
         glyph.set_anchor("bottom", (GLYPH_CENTER_X, 0))
     return glyph

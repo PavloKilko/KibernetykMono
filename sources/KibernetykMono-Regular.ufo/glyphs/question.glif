@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="question" format="2">
+  <advance width="720"/>
+  <unicode hex="003F"/>
+  <outline>
+    <contour>
+      <point x="292.5" y="0" type="line"/>
+      <point x="427.5" y="0" type="line"/>
+      <point x="427.5" y="135" type="line"/>
+      <point x="292.5" y="135" type="line"/>
+    </contour>
+    <contour>
+      <point x="60" y="579.28932" type="line"/>
+      <point x="130.71068" y="579.28932" type="line"/>
+      <point x="251.42136" y="700" type="line"/>
+      <point x="468.57864" y="700" type="line"/>
+      <point x="560" y="608.57864" type="line"/>
+      <point x="560" y="543.42585" type="line"/>
+      <point x="310" y="376.75919" type="line"/>
+      <point x="310" y="260" type="line"/>
+      <point x="410" y="260" type="line"/>
+      <point x="410" y="323.24081" type="line"/>
+      <point x="660" y="489.90748" type="line"/>
+      <point x="660" y="650" type="line"/>
+      <point x="510" y="800" type="line"/>
+      <point x="210" y="800" type="line"/>
+      <point x="60" y="650" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

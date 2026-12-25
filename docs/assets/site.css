@@ -134,7 +134,7 @@ h1, h2, h3, p, pre, dl, dd { margin: 0; }
 
 .font-facts {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   border-block: 1px solid;
   margin-bottom: 42px;
 }
@@ -145,7 +145,7 @@ h1, h2, h3, p, pre, dl, dd { margin: 0; }
 .font-facts > div:first-child { padding-left: 0; }
 .font-facts > div:last-child { border-right: 0; }
 .font-facts dt { font-size: 16px; margin-bottom: 16px; }
-.font-facts dd { font: 400 clamp(35px, 4vw, 62px)/1.25 "Kibernetyk Mono", monospace; }
+.font-facts dd { font: 400 clamp(35px, 4vw, 62px)/1.25 var(--font), monospace; }
 
 .glyph-toolbar {
   display: flex;
@@ -213,7 +213,6 @@ select {
   width: 100%;
   height: auto;
   aspect-ratio: 420 / 480;
-  overflow: visible;
 }
 .glyph-info {
   display: flex;
@@ -525,6 +524,7 @@ select {
   .font-facts > div { padding: 18px 14px; }
   .font-facts dt { font-size: 13px; }
   .font-facts dd { font-size: 34px; }
+  #font-release { font-size: clamp(13px, 4.5vw, 34px); }
   .glyph-toolbar { gap: 10px; }
   .filter-buttons { width: 100%; justify-content: space-between; }
   .filter-buttons button { padding: 12px 9px; font-size: 13px; }

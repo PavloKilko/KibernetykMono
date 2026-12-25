@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import math
+import unicodedata
 from collections.abc import Sequence
 from dataclasses import dataclass, field
 from typing import Any
@@ -85,7 +86,21 @@ class GlyphDefinition:
         """Place base anchors with the outline, keeping stored anchors local."""
 
         offset = self.horizontal_offset(rounded)
-        return {name: (x + offset, y) for name, (x, y) in self.anchors.items()}
+        anchors = {name: (x + offset, y) for name, (x, y) in self.anchors.items()}
+        # Clear ascenders on plain letters. Accented bases (including Ơ and Ư)
+        # have their own mark placement, and dots follow the design height.
+        if (
+            "top" in anchors
+            and self.codepoint is not None
+            and not unicodedata.decomposition(chr(self.codepoint))
+        ):
+            x, y = anchors["top"]
+            ink_top = max(
+                (point.y for path in self.render(rounded, positioned=False) for point in path),
+                default=y,
+            )
+            anchors["top"] = (x, max(y, ink_top))
+        return anchors
 
     def render(
         self,

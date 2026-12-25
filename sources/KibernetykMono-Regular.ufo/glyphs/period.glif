@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="period" format="2">
+  <advance width="720"/>
+  <unicode hex="002E"/>
+  <outline>
+    <contour>
+      <point x="280" y="0" type="line"/>
+      <point x="440" y="0" type="line"/>
+      <point x="440" y="160" type="line"/>
+      <point x="280" y="160" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

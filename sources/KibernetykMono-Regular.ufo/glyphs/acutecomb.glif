@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutecomb" format="2">
+  <unicode hex="0301"/>
+  <anchor x="0" y="0" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-45" y="105" type="line"/>
+      <point x="18.63961" y="105" type="line"/>
+      <point x="145" y="231.36039" type="line"/>
+      <point x="145" y="295" type="line"/>
+      <point x="81.36039" y="295" type="line"/>
+      <point x="-45" y="168.63961" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

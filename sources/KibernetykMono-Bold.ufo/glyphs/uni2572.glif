@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2572" format="2">
+  <advance width="720"/>
+  <unicode hex="2572"/>
+  <outline>
+    <contour>
+      <point x="34.69416" y="1034.69416" type="line"/>
+      <point x="-9.60973" y="1034.69416" type="line"/>
+      <point x="-45.76083" y="1013.0035" type="line"/>
+      <point x="-45.76083" y="983.75027" type="line"/>
+      <point x="689.28984" y="-241.33416" type="line"/>
+      <point x="718.54306" y="-241.33416" type="line"/>
+      <point x="765.76083" y="-213.0035" type="line"/>
+      <point x="765.76083" y="-183.75027" type="line"/>
+      <point x="30.71016" y="1041.33416" type="line"/>
+      <point x="1.45694" y="1041.33416" type="line"/>
+      <point x="-34.69416" y="1019.6435" type="line"/>
+      <point x="-34.69416" y="965.30584" type="line"/>
+      <point x="9.60973" y="965.30584" type="line"/>
+      <point x="20.67639" y="971.94583" type="line"/>
+      <point x="-8.57684" y="971.94583" type="line"/>
+      <point x="696.3725" y="-202.96973" type="line"/>
+      <point x="696.3725" y="-173.7165" type="line"/>
+      <point x="699.32361" y="-171.94583" type="line"/>
+      <point x="728.57684" y="-171.94583" type="line"/>
+      <point x="23.6275" y="1002.96973" type="line"/>
+      <point x="23.6275" y="973.7165" type="line"/>
+      <point x="34.69416" y="980.3565" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

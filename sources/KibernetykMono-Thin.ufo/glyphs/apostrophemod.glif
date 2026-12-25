@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="apostrophemod" format="2">
+  <advance width="720"/>
+  <unicode hex="02BC"/>
+  <outline>
+    <contour>
+      <point x="312" y="752" type="line"/>
+      <point x="408" y="752" type="line"/>
+      <point x="408" y="848" type="line"/>
+      <point x="312" y="848" type="line"/>
+    </contour>
+    <contour>
+      <point x="360" y="824" type="line"/>
+      <point x="360" y="685.94113" type="line"/>
+      <point x="312" y="637.94113" type="line"/>
+      <point x="312" y="637.94113" type="line"/>
+      <point x="312" y="602" type="line"/>
+      <point x="343.94113" y="602" type="line"/>
+      <point x="408" y="666.05887" type="line"/>
+      <point x="408" y="824" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

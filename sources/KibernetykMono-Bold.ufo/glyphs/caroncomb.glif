@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb" format="2">
+  <unicode hex="030C"/>
+  <anchor x="0" y="0" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-161.2" y="311.2" type="line"/>
+      <point x="-161.2" y="224.65013" type="line"/>
+      <point x="-25.34987" y="88.8" type="line"/>
+      <point x="25.34987" y="88.8" type="line"/>
+      <point x="161.2" y="224.65013" type="line"/>
+      <point x="161.2" y="311.2" type="line"/>
+      <point x="74.65013" y="311.2" type="line"/>
+      <point x="-25.34987" y="211.2" type="line"/>
+      <point x="25.34987" y="211.2" type="line"/>
+      <point x="-74.65013" y="311.2" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

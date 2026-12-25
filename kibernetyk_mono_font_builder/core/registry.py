@@ -16,6 +16,12 @@ GlyphBuilder = Callable[[float], GlyphDefinition]
 class GlyphGroup:
     name: str
     builders: Mapping[str, GlyphBuilder]
+    # Selectors already registered by other groups, needed in a subset build.
+    includes: tuple[str, ...] = ()
+
+    @property
+    def selectors(self) -> tuple[str, ...]:
+        return (*self.builders, *self.includes)
 
     def __post_init__(self) -> None:
         if not self.name:
@@ -57,6 +63,11 @@ class GlyphRegistry(Mapping[str, GlyphBuilder]):
                     )
                 self._builders[selector] = builder
                 self._selector_groups[selector] = group.name
+
+        for group in self._groups.values():
+            missing = set(group.includes) - self._builders.keys()
+            if missing:
+                raise ValueError(f"Unknown selectors in {group.name}: {sorted(missing)}")
 
         self._readonly_builders = MappingProxyType(self._builders)
         self._readonly_groups = MappingProxyType(self._groups)
@@ -112,11 +123,12 @@ class GlyphRegistry(Mapping[str, GlyphBuilder]):
             if len(set(selected_groups)) != len(selected_groups):
                 raise ValueError("Glyph groups cannot be selected more than once")
 
-            return [
-                builder(width)
+            selectors = dict.fromkeys(
+                selector
                 for group_name in selected_groups
-                for builder in self._groups[group_name].builders.values()
-            ]
+                for selector in self._groups[group_name].selectors
+            )
+            return [self._builders[selector](width) for selector in selectors]
 
         return [builder(width) for builder in self._builders.values()]
 

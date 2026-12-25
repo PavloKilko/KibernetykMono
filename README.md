@@ -7,7 +7,7 @@ spirit of the Ukrainian Cybernetics School. Its rigid, pared-back letterforms
 recall early mainframe programming interfaces and the ink-stamped texture of fax
 transmissions. It is drawn from points and lines for clean code, dense data,
 and the infrastructure that holds them together. The family includes seven
-weights with Latin and Cyrillic support.
+weights with Latin, Cyrillic and Vietnamese support.
 
 ![Kibernetyk Mono glyphs and seven font weights](./assets/readme-preview.svg)
 

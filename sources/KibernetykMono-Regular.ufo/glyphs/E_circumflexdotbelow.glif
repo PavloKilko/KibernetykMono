@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecircumflexdotbelow" format="2">
+  <advance width="720"/>
+  <unicode hex="1EC6"/>
+  <anchor x="360" y="800" name="top"/>
+  <anchor x="360" y="800" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="660" y="100" type="line"/>
+      <point x="160" y="100" type="line"/>
+      <point x="160" y="700" type="line"/>
+      <point x="660" y="700" type="line"/>
+      <point x="660" y="800" type="line"/>
+      <point x="60" y="800" type="line"/>
+      <point x="60" y="0" type="line"/>
+      <point x="660" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="60" y="350" type="line"/>
+      <point x="560" y="350" type="line"/>
+      <point x="560" y="450" type="line"/>
+      <point x="60" y="450" type="line"/>
+    </contour>
+    <contour>
+      <point x="297.5" y="-212.5" type="line"/>
+      <point x="422.5" y="-212.5" type="line"/>
+      <point x="422.5" y="-87.5" type="line"/>
+      <point x="297.5" y="-87.5" type="line"/>
+    </contour>
+    <contour>
+      <point x="215" y="905" type="line"/>
+      <point x="278.63961" y="905" type="line"/>
+      <point x="378.63961" y="1005" type="line"/>
+      <point x="341.36039" y="1005" type="line"/>
+      <point x="441.36039" y="905" type="line"/>
+      <point x="505" y="905" type="line"/>
+      <point x="505" y="968.63961" type="line"/>
+      <point x="378.63961" y="1095" type="line"/>
+      <point x="341.36039" y="1095" type="line"/>
+      <point x="215" y="968.63961" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

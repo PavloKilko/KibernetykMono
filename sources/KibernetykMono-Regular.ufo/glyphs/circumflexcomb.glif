@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb" format="2">
+  <unicode hex="0302"/>
+  <anchor x="0" y="0" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-145" y="105" type="line"/>
+      <point x="-81.36039" y="105" type="line"/>
+      <point x="18.63961" y="205" type="line"/>
+      <point x="-18.63961" y="205" type="line"/>
+      <point x="81.36039" y="105" type="line"/>
+      <point x="145" y="105" type="line"/>
+      <point x="145" y="168.63961" type="line"/>
+      <point x="18.63961" y="295" type="line"/>
+      <point x="-18.63961" y="295" type="line"/>
+      <point x="-145" y="168.63961" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

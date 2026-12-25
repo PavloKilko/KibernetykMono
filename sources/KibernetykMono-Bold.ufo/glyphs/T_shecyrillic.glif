@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tshecyrillic" format="2">
+  <advance width="720"/>
+  <unicode hex="040B"/>
+  <anchor x="360" y="800" name="top"/>
+  <anchor x="360" y="800" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="60" y="664" type="line"/>
+      <point x="460" y="664" type="line"/>
+      <point x="460" y="800" type="line"/>
+      <point x="60" y="800" type="line"/>
+    </contour>
+    <contour>
+      <point x="192" y="800" type="line"/>
+      <point x="192" y="0" type="line"/>
+      <point x="328" y="0" type="line"/>
+      <point x="328" y="800" type="line"/>
+    </contour>
+    <contour>
+      <point x="192" y="292.16652" type="line"/>
+      <point x="288.16652" y="292.16652" type="line"/>
+      <point x="360" y="364" type="line"/>
+      <point x="503.66696" y="364" type="line"/>
+      <point x="524" y="343.66696" type="line"/>
+      <point x="524" y="0" type="line"/>
+      <point x="660" y="0" type="line"/>
+      <point x="660" y="400" type="line"/>
+      <point x="560" y="500" type="line"/>
+      <point x="303.66696" y="500" type="line"/>
+      <point x="192" y="388.33304" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

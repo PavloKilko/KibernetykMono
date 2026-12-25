@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ring" format="2">
+  <advance width="720"/>
+  <unicode hex="02DA"/>
+  <outline>
+    <contour>
+      <point x="321.2" y="788.8" type="line"/>
+      <point x="321.2" y="874.65013" type="line"/>
+      <point x="335.34987" y="888.8" type="line"/>
+      <point x="384.65013" y="888.8" type="line"/>
+      <point x="398.8" y="874.65013" type="line"/>
+      <point x="398.8" y="825.34987" type="line"/>
+      <point x="384.65013" y="811.2" type="line"/>
+      <point x="335.34987" y="811.2" type="line"/>
+      <point x="321.2" y="825.34987" type="line"/>
+      <point x="321.2" y="911.2" type="line"/>
+      <point x="198.8" y="911.2" type="line"/>
+      <point x="198.8" y="774.65013" type="line"/>
+      <point x="284.65013" y="688.8" type="line"/>
+      <point x="435.34987" y="688.8" type="line"/>
+      <point x="521.2" y="774.65013" type="line"/>
+      <point x="521.2" y="925.34987" type="line"/>
+      <point x="435.34987" y="1011.2" type="line"/>
+      <point x="284.65013" y="1011.2" type="line"/>
+      <point x="198.8" y="925.34987" type="line"/>
+      <point x="198.8" y="788.8" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

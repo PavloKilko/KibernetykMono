@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="backslash" format="2">
+  <advance width="720"/>
+  <unicode hex="005C"/>
+  <outline>
+    <contour>
+      <point x="591.43047" y="-103.57617" type="line"/>
+      <point x="591.43047" y="-43.94705" type="line"/>
+      <point x="212.42118" y="903.57617" type="line"/>
+      <point x="128.56953" y="903.57617" type="line"/>
+      <point x="128.56953" y="843.94705" type="line"/>
+      <point x="507.57882" y="-103.57617" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

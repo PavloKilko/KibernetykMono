@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iacyrillic" format="2">
+  <advance width="720"/>
+  <unicode hex="044F"/>
+  <anchor x="360" y="600" name="top"/>
+  <anchor x="360" y="600" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="160" y="0" type="line"/>
+      <point x="160" y="100.99767" type="line"/>
+      <point x="280.71068" y="230.28699" type="line"/>
+      <point x="280.71068" y="270.71068" type="line"/>
+      <point x="160" y="391.42136" type="line"/>
+      <point x="160" y="458.57864" type="line"/>
+      <point x="201.42136" y="500" type="line"/>
+      <point x="560" y="500" type="line"/>
+      <point x="560" y="0" type="line"/>
+      <point x="660" y="0" type="line"/>
+      <point x="660" y="600" type="line"/>
+      <point x="160" y="600" type="line"/>
+      <point x="60" y="500" type="line"/>
+      <point x="60" y="350" type="line"/>
+      <point x="180.71068" y="229.28932" type="line"/>
+      <point x="180.71068" y="269.71301" type="line"/>
+      <point x="60" y="140.42369" type="line"/>
+      <point x="60" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="180.71068" y="200" type="line"/>
+      <point x="660" y="200" type="line"/>
+      <point x="660" y="300" type="line"/>
+      <point x="180.71068" y="300" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numero" format="2">
+  <advance width="720"/>
+  <unicode hex="2116"/>
+  <outline>
+    <contour>
+      <point x="111.2" y="0" type="line"/>
+      <point x="111.2" y="748.8" type="line"/>
+      <point x="67.12985" y="748.8" type="line"/>
+      <point x="315.92985" y="0" type="line"/>
+      <point x="360" y="0" type="line"/>
+      <point x="360" y="800" type="line"/>
+      <point x="308.8" y="800" type="line"/>
+      <point x="308.8" y="51.2" type="line"/>
+      <point x="352.87015" y="51.2" type="line"/>
+      <point x="104.07015" y="800" type="line"/>
+      <point x="60" y="800" type="line"/>
+      <point x="60" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="454.8" y="677.6" type="line"/>
+      <point x="454.8" y="731.44323" type="line"/>
+      <point x="478.55677" y="755.2" type="line"/>
+      <point x="591.44323" y="755.2" type="line"/>
+      <point x="615.2" y="731.44323" type="line"/>
+      <point x="615.2" y="618.55677" type="line"/>
+      <point x="591.44323" y="594.8" type="line"/>
+      <point x="478.55677" y="594.8" type="line"/>
+      <point x="454.8" y="618.55677" type="line"/>
+      <point x="454.8" y="722.4" type="line"/>
+      <point x="410" y="722.4" type="line"/>
+      <point x="410" y="600" type="line"/>
+      <point x="460" y="550" type="line"/>
+      <point x="610" y="550" type="line"/>
+      <point x="660" y="600" type="line"/>
+      <point x="660" y="750" type="line"/>
+      <point x="610" y="800" type="line"/>
+      <point x="460" y="800" type="line"/>
+      <point x="410" y="750" type="line"/>
+      <point x="410" y="677.6" type="line"/>
+    </contour>
+    <contour>
+      <point x="410" y="377.6" type="line"/>
+      <point x="660" y="377.6" type="line"/>
+      <point x="660" y="422.4" type="line"/>
+      <point x="410" y="422.4" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

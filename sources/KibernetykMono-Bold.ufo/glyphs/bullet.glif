@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bullet" format="2">
+  <advance width="720"/>
+  <unicode hex="2022"/>
+  <outline>
+    <contour>
+      <point x="156" y="96" type="line"/>
+      <point x="564" y="96" type="line"/>
+      <point x="564" y="504" type="line"/>
+      <point x="156" y="504" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

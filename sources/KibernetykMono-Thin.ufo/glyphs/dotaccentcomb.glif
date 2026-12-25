@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaccentcomb" format="2">
+  <unicode hex="0307"/>
+  <anchor x="0" y="0" name="_topdot"/>
+  <outline>
+    <contour>
+      <point x="-40" y="160" type="line"/>
+      <point x="40" y="160" type="line"/>
+      <point x="40" y="240" type="line"/>
+      <point x="-40" y="240" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

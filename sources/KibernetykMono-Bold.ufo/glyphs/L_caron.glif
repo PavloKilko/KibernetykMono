@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lcaron" format="2">
+  <advance width="720"/>
+  <unicode hex="013D"/>
+  <anchor x="360" y="800" name="top"/>
+  <anchor x="360" y="800" name="topdot"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="660" y="136" type="line"/>
+      <point x="196" y="136" type="line"/>
+      <point x="196" y="800" type="line"/>
+      <point x="60" y="800" type="line"/>
+      <point x="60" y="0" type="line"/>
+      <point x="660" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="283.5" y="747" type="line"/>
+      <point x="436.5" y="747" type="line"/>
+      <point x="436.5" y="900" type="line"/>
+      <point x="283.5" y="900" type="line"/>
+    </contour>
+    <contour>
+      <point x="360" y="861.75" type="line"/>
+      <point x="360" y="726.09367" type="line"/>
+      <point x="344.90633" y="711" type="line"/>
+      <point x="283.5" y="711" type="line"/>
+      <point x="283.5" y="634.5" type="line"/>
+      <point x="376.59367" y="634.5" type="line"/>
+      <point x="436.5" y="694.40633" type="line"/>
+      <point x="436.5" y="861.75" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

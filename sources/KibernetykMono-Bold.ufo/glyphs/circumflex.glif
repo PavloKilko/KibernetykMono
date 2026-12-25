@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflex" format="2">
+  <advance width="720"/>
+  <unicode hex="02C6"/>
+  <outline>
+    <contour>
+      <point x="198.8" y="688.8" type="line"/>
+      <point x="285.34987" y="688.8" type="line"/>
+      <point x="385.34987" y="788.8" type="line"/>
+      <point x="334.65013" y="788.8" type="line"/>
+      <point x="434.65013" y="688.8" type="line"/>
+      <point x="521.2" y="688.8" type="line"/>
+      <point x="521.2" y="775.34987" type="line"/>
+      <point x="385.34987" y="911.2" type="line"/>
+      <point x="334.65013" y="911.2" type="line"/>
+      <point x="198.8" y="775.34987" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

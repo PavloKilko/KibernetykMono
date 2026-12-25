@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciicircum" format="2">
+  <advance width="720"/>
+  <unicode hex="005E"/>
+  <outline>
+    <contour>
+      <point x="134.80695" y="493.41216" type="line"/>
+      <point x="207.90717" y="493.41216" type="line"/>
+      <point x="383.10022" y="699.22178" type="line"/>
+      <point x="336.89978" y="699.22178" type="line"/>
+      <point x="512.09283" y="493.41216" type="line"/>
+      <point x="585.19305" y="493.41216" type="line"/>
+      <point x="585.19305" y="561.8114" type="line"/>
+      <point x="383.10022" y="799.22178" type="line"/>
+      <point x="336.89978" y="799.22178" type="line"/>
+      <point x="134.80695" y="561.8114" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

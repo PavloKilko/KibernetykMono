@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="three" format="2">
+  <advance width="720"/>
+  <unicode hex="0033"/>
+  <outline>
+    <contour>
+      <point x="60" y="664" type="line"/>
+      <point x="524" y="664" type="line"/>
+      <point x="524" y="760.16652" type="line"/>
+      <point x="270.16652" y="506.33304" type="line"/>
+      <point x="270.16652" y="410.16652" type="line"/>
+      <point x="503.66696" y="410.16652" type="line"/>
+      <point x="524" y="389.83348" type="line"/>
+      <point x="524" y="206.33304" type="line"/>
+      <point x="453.66696" y="136" type="line"/>
+      <point x="266.33304" y="136" type="line"/>
+      <point x="156.16652" y="246.16652" type="line"/>
+      <point x="60" y="246.16652" type="line"/>
+      <point x="60" y="150" type="line"/>
+      <point x="210" y="0" type="line"/>
+      <point x="510" y="0" type="line"/>
+      <point x="660" y="150" type="line"/>
+      <point x="660" y="446.16652" type="line"/>
+      <point x="560" y="546.16652" type="line"/>
+      <point x="406.16652" y="546.16652" type="line"/>
+      <point x="406.16652" y="450" type="line"/>
+      <point x="660" y="703.83348" type="line"/>
+      <point x="660" y="800" type="line"/>
+      <point x="60" y="800" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>

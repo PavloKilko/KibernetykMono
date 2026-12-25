@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedilla" format="2">
+  <advance width="720"/>
+  <unicode hex="00B8"/>
+  <outline>
+    <contour>
+      <point x="315" y="45" type="line"/>
+      <point x="315" y="-77.81153" type="line"/>
+      <point x="415" y="-127.81153" type="line"/>
+      <point x="415" y="-131.36039" type="line"/>
+      <point x="391.36039" y="-155" type="line"/>
+      <point x="278.63961" y="-155" type="line"/>
+      <point x="228.63961" y="-105" type="line"/>
+      <point x="165" y="-105" type="line"/>
+      <point x="165" y="-168.63961" type="line"/>
+      <point x="241.36039" y="-245" type="line"/>
+      <point x="428.63961" y="-245" type="line"/>
+      <point x="505" y="-168.63961" type="line"/>
+      <point x="505" y="-72.18847" type="line"/>
+      <point x="405" y="-22.18847" type="line"/>
+      <point x="405" y="45" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>1000</integer>
+    </dict>
+  </lib>
+</glyph>
